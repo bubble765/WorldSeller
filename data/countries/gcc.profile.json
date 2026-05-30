@@ -1,0 +1,113 @@
+{
+  "market": "GCC",
+  "market_name_local": "الخليج العربي",
+  "platform_primary": "Noon",
+  "platform_secondary": "Amazon.ae",
+  "currency": "AED",
+  "language": "ar",
+  "consumer_preferences": [
+    "Breathability and comfort in high heat are major apparel purchase drivers",
+    "Modest silhouette and sufficient coverage are important in many women's categories",
+    "Lightweight fabric with good drape is preferred for everyday wear",
+    "Arabic-friendly presentation increases trust and discoverability",
+    "Larger size availability is a meaningful advantage in underserved segments",
+    "Practicality, opacity, and ease of styling matter more than technical jargon"
+  ],
+  "aesthetic_style": [
+    "Modest silhouette: loose, flowing, not body-contouring",
+    "Pastel and earth tones as well as black and navy perform well",
+    "Clean product photography with culturally appropriate styling",
+    "No bare skin in product imagery for conservative contexts",
+    "Family, urban, and everyday outdoor settings feel more relevant than party imagery",
+    "Simple, polished, wearable styling is preferred"
+  ],
+  "content_style": [
+    "Lead with breathable comfort, modest styling, and practicality for daily heat",
+    "Highlight coverage, drape, and outfit versatility before specialist claims",
+    "Arabic product titles and key features improve visibility in KSA and GCC retail",
+    "Keep language clear, respectful, and family-friendly",
+    "Mention washability, colorfastness, and easy everyday use when supported",
+    "Use lifestyle framing around commute, errands, family outings, and seasonal dressing"
+  ],
+  "commerce_concerns": [
+    "Noon Express and fast fulfillment strongly affect conversion",
+    "Cash on Delivery remains important for many shoppers",
+    "Arabic listing support is important for trust and retail relevance",
+    "Free return expectations should be considered in pricing and fit guidance",
+    "Country of origin and care labeling matter on packaging and listings",
+    "Large-size coverage and fit clarity reduce complaints"
+  ],
+  "platform_notes": [
+    "Noon: white background main image, size chart, material composition, and care instructions are expected",
+    "Amazon.ae: A+ Content is valuable for brand-registered sellers",
+    "KSA-facing listings should use especially modest and culturally appropriate visuals",
+    "Both platforms reward strong ratings, clear sizing, and consistent imagery"
+  ],
+  "holiday_and_seasonality": [
+    "May-September: strong demand for breathable, lightweight apparel in extreme heat",
+    "Ramadan and Eid periods shift demand toward modest elegance and gifting",
+    "Back-to-school season can support practical family apparel purchasing",
+    "White Friday remains a major promotional period across platforms"
+  ],
+  "local_keywords": [
+    "كارديغان نسائي",
+    "كارديغان خفيف نسائي",
+    "كارديغان صيفي نسائي",
+    "ملابس نسائية محتشمة خفيفة",
+    "جاكيت نسائي خفيف",
+    "ملابس يومية نسائية قابلة للتنسيق",
+    "كارديغان طويل نسائي",
+    "ملابس نسائية عملية للصيف",
+    "breathable women's cardigan",
+    "modest women's lightweight outer layer"
+  ],
+  "risk_rules": [
+    {
+      "risk_type": "image",
+      "description": "Immodest imagery or overly revealing styling can trigger rejection or weak buyer response in conservative contexts.",
+      "severity": "high",
+      "action": "Use fully covered or culturally appropriate styling and clean presentation."
+    },
+    {
+      "risk_type": "cultural",
+      "description": "Western party, swimwear, or overly body-focused imagery may feel mismatched.",
+      "severity": "high",
+      "action": "Use family-friendly, urban, or everyday outdoor settings."
+    },
+    {
+      "risk_type": "sizing",
+      "description": "Limited size range and unclear fit are common apparel complaints.",
+      "severity": "high",
+      "action": "Provide a clear size chart and offer a broader size range where possible."
+    },
+    {
+      "risk_type": "platform_compliance",
+      "description": "Arabic presentation gaps can reduce trust and platform fit, especially for KSA-facing listings.",
+      "severity": "medium",
+      "action": "Include Arabic product titles or key features and clear origin/care information."
+    },
+    {
+      "risk_type": "functional_claim",
+      "description": "Unverified performance language can create customer distrust even when the visual concept is strong.",
+      "severity": "medium",
+      "action": "Keep claims anchored to visible construction, comfort, and confirmed facts."
+    }
+  ],
+  "evidence_sources": [
+    "Noon women’s cardigan and layering observations",
+    "Amazon.ae women’s apparel observations",
+    "GCC modest fashion and sizing expectation notes",
+    "General GCC marketplace listing best-practice references"
+  ],
+  "price_range_aed": {
+    "budget": "18-45",
+    "sweet_spot": "55-85",
+    "mid_premium": "90-150",
+    "premium": "150+"
+  },
+  "competitor_benchmark": {
+    "quality_standard": "Well-presented modest lifestyle apparel brands in the AED 85-140 range",
+    "price_leader": "Generic lightweight women’s cardigans in the AED 20-45 band",
+    "differentiation_gap": "A breathable, modest, easy-styling women’s outer layer in the AED 55-85 range with better fit clarity and Arabic-ready presentation"
+  }
+}

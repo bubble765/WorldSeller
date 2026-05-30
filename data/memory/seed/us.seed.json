@@ -1,0 +1,63 @@
+{
+  "market": "US",
+  "seed_version": "1.0",
+  "description": "Initial seed memory simulating US expert insights after analyzing several sun protection apparel products",
+  "seed_insights": [
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "Dermatologist endorsement is the single most powerful trust signal in the US market for UV clothing. A single viral dermatologist TikTok video can boost a product's sales significantly. Listings that reference 'dermatologist-recommended' or display the Skin Cancer Foundation seal convert at measurably higher rates.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "US consumers search for 'UPF 50+' not just 'UV protection' — the '50+' is part of the recognized standard. Products that include 'UPF 50+' in the title outperform those using only 'UV protection' or 'sun protection' in search ranking and click-through rate.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "Pockets are non-negotiable for the US outdoor/active demographic. 'With pockets' in the title or first bullet point is a consistent conversion driver for hiking, gardening, and outdoor event use cases. Products without pockets receive explicit complaints from this segment.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "risk_pattern",
+      "content": "Absolute UV claims ('blocks 100% of UV rays', 'prevents skin cancer') are prohibited by Amazon and FTC guidelines. Amazon can suppress listings with unverifiable health claims. The correct formulation is 'UPF 50+ blocks 98% of UV radiation' with a test report reference.",
+      "confidence": "high",
+      "evidence_source": "seed_platform_rules"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "risk_pattern",
+      "content": "'Runs small' is the #1 complaint category for Asian-manufactured UV cardigans in the US market. Products without a detailed US size chart (XS-3XL in inches) consistently receive 1-2 star reviews about sizing. Recommending 'size up' proactively in the listing reduces returns.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "positioning",
+      "content": "The anti-aging skincare investment angle is the fastest-growing purchase motivation for millennial women (25-40). Framing UV clothing as protecting skincare investments ('I spend money on serums — I won't undo it with sun damage') resonates strongly and differentiates from the outdoor/athletic positioning.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "US consumers reject 'anti-tan' or 'whitening' language — these are Asian-market motivators that do not resonate and may alienate US buyers. The correct framing is health/outdoor: 'protect from harmful UV rays', 'dermatologist-recommended', 'outdoor lifestyle protection'.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "risk_pattern",
+      "content": "Unverified 'cooling fabric' claims are a growing complaint category in the US. Products marketed as 'cooling' that don't deliver in 85°F+ heat receive 1-star reviews. Claims must be specific ('contact-cooling ice silk', 'moisture-wicking quick-dry') and accurate.",
+      "confidence": "medium",
+      "evidence_source": "seed_market_research"
+    }
+  ]
+}

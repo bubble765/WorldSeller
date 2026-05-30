@@ -1,0 +1,104 @@
+{
+  "market": "us",
+  "data_period": "2024-Q4 to 2025-Q2",
+  "data_source": "offline_sample",
+  "data_source_note": "Based on Amazon.com search trends, TikTok Shop US, Spate.nyc Sun Care Trends 2026, Wirecutter editorial data",
+  "trends": [
+    {
+      "keyword": "beach cover up sun protection",
+      "search_volume_trend": "rising",
+      "growth_rate": "31% YoY",
+      "purchase_intent_signals": ["buy", "shop", "where to get", "best"],
+      "content_creation_volume": "very_high",
+      "related_hashtags": ["#beachoutfit", "#coverup", "#beachday", "#sunprotection"],
+      "seasonal_peak": ["May", "June", "July", "August"],
+      "category_relevance": ["swimwear_coverup", "sun_protection", "summer_apparel"],
+      "platform_strength": {"amazon": "high", "tiktok": "very_high"},
+      "notes": "TikTok drives impulse purchase; beach lifestyle content performs strongly"
+    },
+    {
+      "keyword": "UPF 50+ cardigan women",
+      "search_volume_trend": "rising",
+      "growth_rate": "28% YoY",
+      "purchase_intent_signals": ["buy", "best", "review", "lightweight"],
+      "content_creation_volume": "high",
+      "related_hashtags": ["#UPFclothing", "#sunshirt", "#spfclothing"],
+      "seasonal_peak": ["April", "May", "June", "July"],
+      "category_relevance": ["sun_protection", "outdoor_apparel", "women_fashion"],
+      "platform_strength": {"amazon": "very_high", "tiktok": "medium"},
+      "notes": "Research-based purchase on Amazon; dermatologist content drives TikTok discovery"
+    },
+    {
+      "keyword": "sun protection clothing dermatologist recommended",
+      "search_volume_trend": "rising",
+      "growth_rate": "45% YoY",
+      "purchase_intent_signals": ["recommended", "best", "buy", "dermatologist"],
+      "content_creation_volume": "high",
+      "related_hashtags": ["#dermatologist", "#skincare", "#sunprotection", "#skincancer"],
+      "seasonal_peak": ["May", "June", "July"],
+      "category_relevance": ["sun_protection", "skincare_adjacent", "health_wellness"],
+      "platform_strength": {"amazon": "high", "tiktok": "very_high"},
+      "notes": "Skin Cancer Foundation updated seal criteria May 2025 — medical credibility rising"
+    },
+    {
+      "keyword": "lightweight sun shirt women pockets",
+      "search_volume_trend": "stable_high",
+      "growth_rate": "18% YoY",
+      "purchase_intent_signals": ["buy", "best", "with pockets", "lightweight"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#outdoorfashion", "#hikingoutfit", "#sunshirt"],
+      "seasonal_peak": ["April", "May", "June", "July", "August"],
+      "category_relevance": ["outdoor_apparel", "hiking", "sun_protection"],
+      "platform_strength": {"amazon": "very_high", "tiktok": "low"},
+      "notes": "Pockets are non-negotiable for outdoor demographic; include in title"
+    },
+    {
+      "keyword": "anti aging sun protection clothing",
+      "search_volume_trend": "rising",
+      "growth_rate": "52% YoY",
+      "purchase_intent_signals": ["anti-aging", "prevent sun damage", "skincare"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#antiaging", "#skincare", "#sunprotection", "#spf"],
+      "seasonal_peak": ["March", "April", "May", "June"],
+      "category_relevance": ["skincare_adjacent", "sun_protection", "women_fashion"],
+      "platform_strength": {"amazon": "medium", "tiktok": "high"},
+      "notes": "Millennial women framing UV clothing as skincare investment — fastest growing segment"
+    },
+    {
+      "keyword": "cooling sun protection jacket women",
+      "search_volume_trend": "rising",
+      "growth_rate": "38% YoY",
+      "purchase_intent_signals": ["cooling", "breathable", "buy", "best"],
+      "content_creation_volume": "high",
+      "related_hashtags": ["#coolingclothing", "#heatwave", "#sunprotection"],
+      "seasonal_peak": ["June", "July", "August"],
+      "category_relevance": ["sun_protection", "summer_apparel", "outdoor"],
+      "platform_strength": {"amazon": "high", "tiktok": "very_high"},
+      "notes": "Climate change / heat dome narrative drives TikTok content; cooling fabric tech is viral hook"
+    },
+    {
+      "keyword": "UPF clothing outdoor hiking women",
+      "search_volume_trend": "stable_high",
+      "growth_rate": "22% YoY",
+      "purchase_intent_signals": ["hiking", "outdoor", "buy", "best"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#hikingoutfit", "#outdoorwomen", "#UPFclothing"],
+      "seasonal_peak": ["April", "May", "June", "July", "August"],
+      "category_relevance": ["outdoor_apparel", "hiking", "sun_protection"],
+      "platform_strength": {"amazon": "high", "tiktok": "medium"},
+      "notes": "Pacific Northwest and Southwest desert markets especially strong"
+    },
+    {
+      "keyword": "sun protective cardigan travel",
+      "search_volume_trend": "rising",
+      "growth_rate": "29% YoY",
+      "purchase_intent_signals": ["travel", "pack", "lightweight", "buy"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#traveloutfit", "#packinglist", "#sunprotection"],
+      "seasonal_peak": ["March", "April", "May", "June", "July"],
+      "category_relevance": ["travel_apparel", "sun_protection", "summer_fashion"],
+      "platform_strength": {"amazon": "medium", "tiktok": "medium"},
+      "notes": "Packable feature is key differentiator for travel segment"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "market": "Germany",
+  "seed_version": "1.0",
+  "description": "Initiales Seed-Memory, simuliert Erkenntnisse des Deutschland-Experten nach Analyse mehrerer UV-Schutzkleidungsprodukte",
+  "seed_insights": [
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "Deutsche Käufer sind fundamental datengetrieben — 52% zahlen laut Akeneo 2025 mehr für hochwertige, spezifische Produktinhalte. UV Standard 801 (Hohenstein Institut) ist das stärkste Zertifizierungssignal: testet bei Nässe, Dehnung und nach dem Waschen. Produkte mit UV Standard 801 können 20-30% Preisaufschlag gegenüber nicht-zertifizierten Alternativen erzielen.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "Vollständige Materialangaben sind in Deutschland Pflicht, nicht optional. '92% Polyamid, 8% Elasthan' im Titel oder ersten Bullet erhöht die Conversion. Fehlende Materialangaben führen zu expliziten Beschwerden ('Materialangaben unvollständig') und schlechten Bewertungen von deutschen Käufern.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "OEKO-TEX STANDARD 100 ist in Deutschland Mindeststandard — ohne Zertifikat sinkt die Conversion deutlich. Nachhaltigkeit (recyceltes Polyamid, Bio-Baumwolle) ist ein Mainstream-Kaufargument, nicht nur eine Nische. Langlebigkeit ('Schutz nach 40 Wäschen erhalten') ist ein starkes Differenzierungsmerkmal.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "risk_pattern",
+      "content": "Deutsche Käufer hinterlassen detaillierte, recherchierte Negativbewertungen zu nicht verifizierbaren UV-Angaben. Eine solche Bewertung kann das Rating eines Produkts dauerhaft beschädigen. Die Verbraucherzentrale überwacht aktiv irreführende UV-Behauptungen — rechtliche Konsequenzen sind möglich.",
+      "confidence": "high",
+      "evidence_source": "seed_platform_rules"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "risk_pattern",
+      "content": "'Schutz verliert sich nach dem Waschen' ist die häufigste Beschwerde bei UV-Kleidung in Deutschland. Produkte, die Waschbeständigkeit nicht explizit adressieren, erhalten systematisch schlechtere Bewertungen. 'UV-Schutz bleibt nach X Wäschen erhalten' ist ein konversionsförderndes Argument.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "risk_pattern",
+      "content": "Deutschland hat die höchste E-Commerce-Retourenquote in Europa (~50% bei Kleidung). Fehlende oder ungenaue Größentabellen auf Deutsch sind die Hauptursache. Eine klare deutsche Größentabelle mit cm-Angaben reduziert Retouren signifikant und verbessert das Bewertungsprofil.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "positioning",
+      "content": "'UV-Schutz' ist der meistgesuchte technische Begriff in Deutschland (mehr als 'UPF'). 'Sonnenschutz' ist die verbraucherfreundliche Version. Titel-Formel: 'UV-Schutz Strickjacke Damen UPF 50+ [Zertifizierung] - Atmungsaktiv [Material%] Sonnenschutz' maximiert Sichtbarkeit und Vertrauen.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "Deutsche Käufer reisen zunehmend ans Mittelmeer und in tropische Länder — UV-Kleidung als Reiseessential ist ein wachsendes Segment. Outdoor-Kultur (Bayern, Schwarzwald, Rheintal) treibt Nachfrage nach funktionaler UV-Kleidung für Wandern und Radfahren.",
+      "confidence": "medium",
+      "evidence_source": "seed_market_research"
+    }
+  ]
+}

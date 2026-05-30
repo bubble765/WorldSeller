@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "target_markets": ["Japan", "Germany"],
+  "clusters": [
+    {
+      "cluster_id": "uv_commute_apparel_accessories",
+      "goal": "验证 Japan / Germany 在防晒、通勤、合规表达上的国家经验是否会跨相近商品复用",
+      "files": [
+        "uv_womens_mesh_hoodie.json",
+        "uv_mens_dryex_hoodie.json",
+        "uv_lightweight_parasol.json",
+        "uv_packable_hat.json"
+      ]
+    },
+    {
+      "cluster_id": "lunch_to_go_containers",
+      "goal": "验证 Germany 在规格、密封、保温与材料表述上的经验是否会跨容器类商品复用，同时检查 Japan 的便携、通勤、分隔使用场景是否会累积",
+      "files": [
+        "bento_lunchbowl_mepal.json",
+        "insulated_lunch_pot_mepal.json",
+        "travel_mug_compact_emsa.json",
+        "travel_mug_cool3_emsa.json"
+      ]
+    }
+  ]
+}

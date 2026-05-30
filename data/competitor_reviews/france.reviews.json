@@ -1,0 +1,128 @@
+{
+  "market": "france",
+  "product_category": "cardigan_protection_UV",
+  "data_source": "offline_sample",
+  "data_source_note": "Basé sur les patterns d'avis Amazon.fr, Ker Sun reviews (4.6/5, 3000+ avis), Zalando France, ELLE France 2025",
+  "reviews": [
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "protection solaire élégante pour la ville",
+      "praise_points": ["léger comme une plume", "protection UV réelle", "look chic pas sportif"],
+      "complaint_points": [],
+      "decision_factor": "photos lifestyle Parisiennes dans la fiche produit",
+      "language_style": "mode_consciente",
+      "quote": "Enfin une protection solaire qui ne fait pas tenue de randonnée. Je le porte au bureau et en terrasse, personne ne sait que c'est anti-UV."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "vacances Côte d'Azur",
+      "praise_points": ["parfait pour la plage et la ville", "respirant", "OEKO-TEX certifié"],
+      "complaint_points": [],
+      "decision_factor": "certification OEKO-TEX visible sur la fiche",
+      "language_style": "vacances_lifestyle",
+      "quote": "Emmené à Nice pour deux semaines. Parfait du matin au soir — plage, marché, restaurant. La certification OEKO-TEX m'a rassurée sur la qualité."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "recommandation dermatologue",
+      "praise_points": ["protection UV sérieuse", "confortable", "lavable en machine"],
+      "complaint_points": ["taille un peu petite — prendre une taille au-dessus"],
+      "decision_factor": "mention de la recommandation dermatologique",
+      "language_style": "santé_consciente",
+      "quote": "Mon dermatologue m'a conseillé les vêtements anti-UV après un carcinome. Celui-ci est le premier que je trouve vraiment élégant. Prendre une taille au-dessus."
+    },
+    {
+      "rating": 2,
+      "sentiment": "negative",
+      "purchase_motivation": "protection solaire légère",
+      "praise_points": ["joli design"],
+      "complaint_points": ["trop chaud en été", "pas du tout respirant", "transpiration excessive"],
+      "decision_factor": "prix bas — regrets",
+      "language_style": "déçue_pratique",
+      "quote": "Impossible à porter en juillet — j'avais l'impression d'être dans un sac plastique. La légèreté annoncée ne correspond pas à la réalité."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "prévention cancer de la peau",
+      "praise_points": ["protection UV vérifiée", "style quotidien", "facile à entretenir"],
+      "complaint_points": [],
+      "decision_factor": "article ELLE France sur les vêtements anti-UV",
+      "language_style": "santé_mode",
+      "quote": "Après avoir lu l'article d'ELLE sur l'explosion des cancers de la peau, j'ai cherché une solution stylée. Ce cardigan est parfait — protection sans sacrifier le style."
+    },
+    {
+      "rating": 3,
+      "sentiment": "mixed",
+      "purchase_motivation": "usage quotidien été",
+      "praise_points": ["beau coloris", "coupe flatteuse"],
+      "complaint_points": ["protection UV disparaît au lavage", "après 5 lavages la protection semble réduite"],
+      "decision_factor": "design",
+      "language_style": "pratique_neutre",
+      "quote": "Le design est très bien mais j'ai l'impression que la protection UV diminue après plusieurs lavages. Dommage qu'il n'y ait pas d'indication sur la durabilité."
+    },
+    {
+      "rating": 1,
+      "sentiment": "negative",
+      "purchase_motivation": "protection UV",
+      "praise_points": [],
+      "complaint_points": ["trop sportif / technique", "ne va pas avec une tenue de ville", "look randonnée pas bureau"],
+      "decision_factor": "photos trompeuses",
+      "language_style": "mode_exigeante",
+      "quote": "Les photos montraient quelque chose d'élégant mais en réalité c'est clairement un vêtement de sport. Pas du tout adapté pour le bureau ou une sortie en ville."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "jardinage et activités extérieures",
+      "praise_points": ["bonne protection", "lavable", "pratique avec les poches"],
+      "complaint_points": ["couleur légèrement différente des photos"],
+      "decision_factor": "poches mentionnées dans la description",
+      "language_style": "pratique_outdoor",
+      "quote": "Parfait pour le jardin et les balades. Les poches sont vraiment utiles. La couleur est un peu plus beige que sur les photos mais ça reste joli."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "cadeau fête des mères",
+      "praise_points": ["emballage soigné", "design élégant", "fonctionnel et beau"],
+      "complaint_points": [],
+      "decision_factor": "aspect cadeau et double utilité mode + protection",
+      "language_style": "cadeau_famille",
+      "quote": "Offert à ma mère pour la fête des mères. Elle adore — elle dit que c'est le premier vêtement anti-UV qu'elle trouve vraiment beau."
+    },
+    {
+      "rating": 2,
+      "sentiment": "negative",
+      "purchase_motivation": "protection solaire quotidienne",
+      "praise_points": ["tissu agréable"],
+      "complaint_points": ["tailles trop petites", "M correspond à un S français", "retour compliqué"],
+      "decision_factor": "prix attractif — regrets",
+      "language_style": "frustrée_taille",
+      "quote": "Je fais du 38 français et le M était beaucoup trop petit. Pas de tableau des tailles en cm sur la fiche. Le retour depuis la France vers un vendeur étranger est une galère."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "voyage Provence",
+      "praise_points": ["léger à transporter", "polyvalent ville et nature", "bonne protection"],
+      "complaint_points": ["aurait aimé des poches"],
+      "decision_factor": "légèreté et polyvalence",
+      "language_style": "voyageuse",
+      "quote": "Emmené en Provence pour une semaine de randonnée et visites. Léger, efficace, s'adapte à tout. Juste dommage qu'il n'y ait pas de poches."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "peau sensible post-traitement",
+      "praise_points": ["doux sur peau sensible", "OEKO-TEX sans produits chimiques", "protection totale"],
+      "complaint_points": [],
+      "decision_factor": "certification OEKO-TEX pour peau sensible",
+      "language_style": "santé_sensible",
+      "quote": "Après une chimio, ma peau est très sensible au soleil. Ce cardigan OEKO-TEX est doux, couvre bien et ne provoque aucune irritation."
+    }
+  ]
+}

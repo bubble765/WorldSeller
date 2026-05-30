@@ -1,0 +1,22 @@
+{
+  "title": "Women's AIRism UV Protection Long-Sleeve T-Shirt",
+  "description": "A fitted women's UV long-sleeve base layer based on UNIQLO's AIRism UV Protection Long-Sleeve T-Shirt. The official product highlights soft smooth AIRism fabric, ultra stretch, UV protection, UPF 50+, longer sleeves with thumb holes, and suitability for sports, everyday outings, and at-home wear.",
+  "materials": ["76% Polyester", "14% Nylon", "10% Spandex", "76% recycled polyester fiber"],
+  "certifications": ["UPF 50+", "UV Protection"],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Women's fitted AIRism long-sleeve tee with thumb holes, smooth stretch fabric, clean athletic base-layer silhouette, running and everyday urban styling",
+  "price_usd": 29.9,
+  "cluster": "uv_close_to_skin_wearables",
+  "product_family": "top",
+  "function_tags": ["uv_protection", "cool_touch", "stretch"],
+  "use_case_tags": ["sports", "dailywear", "commute"],
+  "source_urls": [
+    "https://www.uniqlo.com/us/en/products/E466587-000/00"
+  ],
+  "validation_notes": {
+    "why_in_set": "与外层 UV outerwear 不同，更接近贴身功能层，可验证 memory 是否会把 outerwear 的证据和内容策略误迁移过来",
+    "expected_overlap": ["UV proof framing", "thumb-hole hand coverage", "summer comfort"],
+    "expected_difference": ["应更强调 fitted base-layer、AIRism smoothness、sports / dailywear，而不是外套型 pocketable 或 rain-ready 逻辑"]
+  }
+}

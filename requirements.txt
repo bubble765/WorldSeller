@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sse-starlette
+sqlalchemy
+aiosqlite
+greenlet
+pydantic
+pydantic-settings
+chromadb
+httpx
+instructor
+langchain-core
+langgraph
+openai
+anthropic
+qcloud-cos-sdk

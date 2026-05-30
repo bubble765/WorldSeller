@@ -1,0 +1,113 @@
+{
+  "market": "Germany",
+  "market_name_local": "Deutschland",
+  "platform_primary": "Amazon.de",
+  "platform_secondary": "Zalando DE",
+  "currency": "EUR",
+  "language": "de",
+  "consumer_preferences": [
+    "German buyers value material specificity, fit clarity, and durability details",
+    "Function matters, but ordinary apparel should still start from fabric, fit, and care transparency",
+    "Full composition visibility and reliable sizing strongly affect trust",
+    "Minimal, practical design performs better than exaggerated fashion statements",
+    "Breathability, comfort, and workmanship are more persuasive than vague claims",
+    "Shoppers often read long reviews carefully before purchasing"
+  ],
+  "aesthetic_style": [
+    "Practical and functional without loud styling",
+    "Classic neutral colors such as black, navy, grey, beige, and forest green",
+    "Versatile city-to-outdoor appearance",
+    "Clean design with restrained detailing",
+    "Natural product imagery and technical neatness are appreciated",
+    "Lifestyle settings can include commute, travel, cycling, and weekend outdoor use"
+  ],
+  "content_style": [
+    "Lead with material composition, comfort, and practical use",
+    "Use precise and evidence-friendly wording instead of emotional exaggeration",
+    "Explain fit, care, and durability in a direct way",
+    "Place composition and sizing early in the listing",
+    "Highlight breathable feel and easy layering only when supported",
+    "Avoid superlatives without evidence"
+  ],
+  "commerce_concerns": [
+    "Germany has a high apparel return rate, so fit clarity is critical",
+    "German-language sizing and care guidance reduce hesitation",
+    "Consumer protection expectations are strict around misleading wording",
+    "Detailed negative reviews can materially affect performance",
+    "Shoppers expect complete composition and practical product information",
+    "Consistency between imagery and product facts is important"
+  ],
+  "platform_notes": [
+    "Amazon.de: German-language composition, care, and size details are essential",
+    "Zalando DE: visual polish matters, but fit and material transparency still dominate trust",
+    "Otto and other catalog-like channels reward clear, practical product descriptions",
+    "Product pages should feel researched, concrete, and low-hype"
+  ],
+  "holiday_and_seasonality": [
+    "Spring and early summer support lightweight layering demand",
+    "Travel periods increase interest in versatile breathable apparel",
+    "Late summer still supports light outer-layer positioning",
+    "City-to-weekend versatility is especially relevant in warmer months"
+  ],
+  "local_keywords": [
+    "Damen Strickjacke",
+    "leichte Damen Strickjacke",
+    "atmungsaktive Damen Strickjacke",
+    "Cardigan Damen Büro",
+    "Sommer Strickjacke Damen",
+    "Damen Jacke leicht",
+    "leichte Damen Oberbekleidung",
+    "bequeme Damen Strickjacke",
+    "Damen Cardigan Alltag",
+    "leichte Übergangsjacke Damen"
+  ],
+  "risk_rules": [
+    {
+      "risk_type": "platform_compliance",
+      "description": "Die vollständige Faserzusammensetzung in deutscher Sprache ist für Textilien wesentlich.",
+      "severity": "high",
+      "action": "Die exakte Materialzusammensetzung klar auf der Produktseite angeben."
+    },
+    {
+      "risk_type": "sizing",
+      "description": "Unklare Größenhinweise führen häufig zu Retouren und negativen Rezensionen.",
+      "severity": "high",
+      "action": "Eine EU-Größentabelle in cm und Hinweise zur Passform ergänzen."
+    },
+    {
+      "risk_type": "functional_claim",
+      "description": "Unscharfe oder übertriebene Funktionsversprechen wirken im deutschen Markt schnell unglaubwürdig.",
+      "severity": "medium",
+      "action": "Nur bestätigte, konkret beschreibbare Vorteile kommunizieren."
+    },
+    {
+      "risk_type": "image",
+      "description": "Zu mode-lastige oder zu wenig informative Darstellung kann Vertrauen senken.",
+      "severity": "medium",
+      "action": "Klare Produktdarstellung mit praktischen Kontextbildern kombinieren."
+    },
+    {
+      "risk_type": "platform_compliance",
+      "description": "Widersprüche zwischen Produkttext, Materialangaben und Bildern erhöhen Reklamationsrisiko.",
+      "severity": "medium",
+      "action": "Alle Listing-Elemente auf Konsistenz prüfen."
+    }
+  ],
+  "evidence_sources": [
+    "Amazon.de Damen-Strickjacke observations",
+    "General German apparel buyer behavior notes",
+    "EU textile composition and consumer expectation summary",
+    "German-language listing clarity best-practice notes"
+  ],
+  "price_range_eur": {
+    "budget": "9-18",
+    "sweet_spot": "20-35",
+    "certified_premium": "28-40",
+    "specialist": "40-60"
+  },
+  "competitor_benchmark": {
+    "quality_standard": "Well-presented mid-range cardigan and light outerwear brands in the €30-50 range",
+    "price_leader": "Budget Amazon.de cardigan listings in the €12-22 range",
+    "differentiation_gap": "A practical, breathable, clearly sized women's cardigan in the €24-38 band with stronger trust presentation"
+  }
+}

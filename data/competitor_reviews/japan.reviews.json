@@ -1,0 +1,158 @@
+{
+  "market": "japan",
+  "product_category": "UV防護カーディガン",
+  "data_source": "offline_sample",
+  "data_source_note": "Amazon Japan・楽天市場レビューパターン、LDK杂志テスト結果（2024）に基づく",
+  "reviews": [
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "通勤・オフィス用UV対策",
+      "praise_points": ["UV遮蔽率97%以上で安心", "接触冷感が本物", "きれいめで職場でも使える"],
+      "complaint_points": [],
+      "decision_factor": "具体的なUV遮蔽率の数値記載",
+      "language_style": "丁寧・機能重視",
+      "quote": "UV遮蔽率97.3%という数値が決め手でした。着た瞬間ひんやりして、オフィスの冷房でも快適です。"
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "美白対策・白肌キープ",
+      "praise_points": ["着る日焼け止めとして毎日使用", "薄手で重ねやすい", "白肌を守れている実感"],
+      "complaint_points": [],
+      "decision_factor": "着る日焼け止めというコンセプト",
+      "language_style": "美容意識高め",
+      "quote": "スキンケアに力を入れているので、日焼けで台無しにしたくなくて購入。毎日の通勤に欠かせません。"
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "体型カバー・二の腕隠し",
+      "praise_points": ["お尻まで隠れる長さ", "二の腕がすっきり見える", "きれいめシルエット"],
+      "complaint_points": ["袖が少し細め"],
+      "decision_factor": "体型カバーの商品説明",
+      "language_style": "ファッション意識",
+      "quote": "二の腕が気になっていたので長袖を探していました。お尻まで隠れる丈感が最高です。袖は少し細めなので腕が太い方は注意。"
+    },
+    {
+      "rating": 2,
+      "sentiment": "negative",
+      "purchase_motivation": "UV対策",
+      "praise_points": ["デザインは好き"],
+      "complaint_points": ["UVカットの数値記載なし", "実際の効果が不明", "洗濯後に効果が落ちた気がする"],
+      "decision_factor": "価格の安さ（後悔）",
+      "language_style": "不満・懐疑的",
+      "quote": "UVカットと書いてあるのに何%カットするのか全く記載がない。洗濯を数回したら効果が落ちた気がします。"
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "冷房対策・室内使用",
+      "praise_points": ["冷房の効いたオフィスで重宝", "薄手なのに暖かい", "折りたたんでバッグに入る"],
+      "complaint_points": [],
+      "decision_factor": "冷房対策の用途説明",
+      "language_style": "実用重視",
+      "quote": "夏は外の暑さと室内の冷房の温度差がつらくて。これを羽織るだけで解決しました。折りたたんでポーチに入るのも便利。"
+    },
+    {
+      "rating": 1,
+      "sentiment": "negative",
+      "purchase_motivation": "通勤用UV対策",
+      "praise_points": [],
+      "complaint_points": ["サイズが小さすぎる", "Mを注文したのにSサイズ相当", "返品対応が悪い"],
+      "decision_factor": "価格（後悔）",
+      "language_style": "怒り・失望",
+      "quote": "いつもMサイズなのに全然入りませんでした。中国サイズなのか説明もなく、返品しようとしたら海外発送で手続きが複雑すぎる。"
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "自転車通勤のUV対策",
+      "praise_points": ["指穴付きで手首まで守れる", "吸汗速乾で快適", "UPF50+の安心感"],
+      "complaint_points": ["もう少し長い丈があれば完璧"],
+      "decision_factor": "指穴付きの機能",
+      "language_style": "機能重視・アクティブ",
+      "quote": "自転車通勤なので手首まで日焼けしていたのが悩みでした。指穴付きで完全にカバーできて満足です。"
+    },
+    {
+      "rating": 3,
+      "sentiment": "mixed",
+      "purchase_motivation": "夏の外出用",
+      "praise_points": ["デザインはきれいめ", "素材は悪くない"],
+      "complaint_points": ["洗濯後に毛玉が出た", "思ったより透ける"],
+      "decision_factor": "デザイン",
+      "language_style": "普通・中立",
+      "quote": "デザインは気に入っていますが、数回洗ったら毛玉が出てきました。また、白は少し透けるので下に着るものを選びます。"
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "アイスシルク素材への興味",
+      "praise_points": ["アイスシルクの冷感が本物", "高見えする素材感", "UVカット効果も実感"],
+      "complaint_points": [],
+      "decision_factor": "アイスシルク素材の説明",
+      "language_style": "素材こだわり",
+      "quote": "アイスシルクという素材が気になって購入。着た瞬間のひんやり感が想像以上でした。安っぽく見えないのも◎"
+    },
+    {
+      "rating": 2,
+      "sentiment": "negative",
+      "purchase_motivation": "UV対策",
+      "praise_points": ["色は好き"],
+      "complaint_points": ["シワになりやすい", "通勤中にシワシワになった", "アイロンが必要"],
+      "decision_factor": "写真のきれいさ（後悔）",
+      "language_style": "実用不満",
+      "quote": "通勤で着ていたらすぐシワシワになってしまいました。オフィスに着いたときには見られた状態じゃなかったです。"
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "母の日プレゼント",
+      "praise_points": ["プレゼントに最適", "上品なデザイン", "母に喜ばれた"],
+      "complaint_points": [],
+      "decision_factor": "きれいめデザインとUV機能の両立",
+      "language_style": "ギフト用途",
+      "quote": "母の日に贈りました。UV対策になるし、きれいめなデザインで普段使いもできると喜んでもらえました。"
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "楽天スーパーセールでの購入",
+      "praise_points": ["コスパが良い", "UV機能は十分", "楽天ポイントで実質安く買えた"],
+      "complaint_points": ["配送が少し遅かった"],
+      "decision_factor": "楽天セール価格＋ポイント還元",
+      "language_style": "コスパ重視",
+      "quote": "楽天スーパーセールで購入。ポイント込みでかなりお得でした。UV機能も問題なく、コスパは最高です。"
+    },
+    {
+      "rating": 1,
+      "sentiment": "negative",
+      "purchase_motivation": "UV対策",
+      "praise_points": [],
+      "complaint_points": ["最高級表現が誇大広告", "日本一と書いてあるが根拠なし", "品質が期待以下"],
+      "decision_factor": "誇大広告に騙された",
+      "language_style": "怒り・消費者意識高め",
+      "quote": "「日本一のUVカット」と書いてあったので期待しましたが、根拠となる数値も認証もなし。誇大広告だと思います。"
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "海・プール用",
+      "praise_points": ["速乾性が高い", "水に濡れても快適", "UPF50+で安心"],
+      "complaint_points": [],
+      "decision_factor": "速乾・UPF50+の組み合わせ",
+      "language_style": "アウトドア・レジャー",
+      "quote": "海でラッシュガード代わりに使っています。すぐ乾くし、UPF50+なので安心して使えます。"
+    },
+    {
+      "rating": 3,
+      "sentiment": "mixed",
+      "purchase_motivation": "ガーデニング用",
+      "praise_points": ["UV対策になる", "動きやすい"],
+      "complaint_points": ["洗濯後にUV効果が落ちた気がする", "色あせが早い"],
+      "decision_factor": "機能性",
+      "language_style": "実用・ガーデニング",
+      "quote": "ガーデニングに使っています。洗濯を繰り返したら少し色あせてきました。UV効果も最初より落ちた気がします。"
+    }
+  ]
+}

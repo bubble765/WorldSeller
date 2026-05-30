@@ -1,0 +1,99 @@
+{
+  "market": "germany",
+  "data_period": "2024-Q4 to 2025-Q2",
+  "data_source": "offline_sample",
+  "data_source_note": "Based on Amazon.de bestseller data, Akeneo 2025 German Consumer Survey, Hohenstein Institute UV Standard 801, Zalando DE category data",
+  "trends": [
+    {
+      "keyword": "UV-Schutz Strickjacke Damen zertifiziert",
+      "keyword_en": "certified UV protection cardigan women",
+      "search_volume_trend": "rising",
+      "growth_rate": "42% YoY",
+      "purchase_intent_signals": ["kaufen", "zertifiziert", "empfehlung", "test"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#UVSchutz", "#Sonnenschutz", "#Strickjacke", "#zertifiziert"],
+      "seasonal_peak": ["April", "Mai", "Juni", "Juli"],
+      "category_relevance": ["UV_Schutzkleidung", "Damenmode", "Outdoor"],
+      "platform_strength": {"amazon_de": "very_high", "zalando_de": "medium"},
+      "notes": "Deutsche Käufer suchen explizit nach Zertifizierung — UV Standard 801 ist das stärkste Signal"
+    },
+    {
+      "keyword": "UV-Schutz Jacke Damen atmungsaktiv",
+      "keyword_en": "breathable UV protection jacket women",
+      "search_volume_trend": "rising",
+      "growth_rate": "35% YoY",
+      "purchase_intent_signals": ["atmungsaktiv", "kaufen", "leicht", "Sommer"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#UVSchutz", "#atmungsaktiv", "#Outdoor", "#Sommer"],
+      "seasonal_peak": ["Mai", "Juni", "Juli", "August"],
+      "category_relevance": ["UV_Schutzkleidung", "Outdoor", "Sport"],
+      "platform_strength": {"amazon_de": "high", "zalando_de": "high"},
+      "notes": "Atmungsaktivität ist die wichtigste Funktion nach UV-Schutz — muss im Titel stehen"
+    },
+    {
+      "keyword": "Sonnenschutz Kleidung Damen OEKO-TEX",
+      "keyword_en": "sun protection clothing women OEKO-TEX",
+      "search_volume_trend": "stable_rising",
+      "growth_rate": "28% YoY",
+      "purchase_intent_signals": ["OEKO-TEX", "nachhaltig", "kaufen", "zertifiziert"],
+      "content_creation_volume": "low",
+      "related_hashtags": ["#OEKOTEX", "#Nachhaltigkeit", "#Sonnenschutz"],
+      "seasonal_peak": ["März", "April", "Mai"],
+      "category_relevance": ["Nachhaltigkeit", "UV_Schutzkleidung", "Qualität"],
+      "platform_strength": {"amazon_de": "medium", "zalando_de": "medium"},
+      "notes": "OEKO-TEX ist Mindeststandard in Deutschland — ohne Zertifikat sinkt die Conversion deutlich"
+    },
+    {
+      "keyword": "UV-Schutz nach dem Waschen erhalten",
+      "keyword_en": "UV protection maintained after washing",
+      "search_volume_trend": "rising",
+      "growth_rate": "39% YoY",
+      "purchase_intent_signals": ["Waschen", "dauerhaft", "kaufen", "langlebig"],
+      "content_creation_volume": "low",
+      "related_hashtags": ["#UVSchutz", "#Qualität", "#langlebig"],
+      "seasonal_peak": ["März", "April", "Mai"],
+      "category_relevance": ["Qualität", "UV_Schutzkleidung", "Langlebigkeit"],
+      "platform_strength": {"amazon_de": "high", "zalando_de": "low"},
+      "notes": "Häufigste Beschwerde: Schutz verliert sich nach dem Waschen — wer das proaktiv adressiert, gewinnt Vertrauen"
+    },
+    {
+      "keyword": "UPF 50 Strickjacke Damen Wandern",
+      "keyword_en": "UPF 50 cardigan women hiking",
+      "search_volume_trend": "stable_high",
+      "growth_rate": "21% YoY",
+      "purchase_intent_signals": ["Wandern", "Outdoor", "kaufen", "leicht"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#Wandern", "#Outdoor", "#UVSchutz", "#Bayern"],
+      "seasonal_peak": ["April", "Mai", "Juni", "Juli", "August"],
+      "category_relevance": ["Outdoor", "Wandern", "UV_Schutzkleidung"],
+      "platform_strength": {"amazon_de": "high", "zalando_de": "medium"},
+      "notes": "Bayern, Schwarzwald, Rheintal — starke Outdoor-Kultur treibt Nachfrage nach funktionaler UV-Kleidung"
+    },
+    {
+      "keyword": "Sonnenschutz Reise Jacke Damen leicht",
+      "keyword_en": "lightweight travel sun protection jacket women",
+      "search_volume_trend": "rising",
+      "growth_rate": "31% YoY",
+      "purchase_intent_signals": ["Reise", "leicht", "packbar", "kaufen"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#Reise", "#Urlaub", "#Sonnenschutz", "#Mittelmeer"],
+      "seasonal_peak": ["März", "April", "Mai", "Juni"],
+      "category_relevance": ["Reise", "UV_Schutzkleidung", "Sommer"],
+      "platform_strength": {"amazon_de": "medium", "zalando_de": "medium"},
+      "notes": "Deutsche reisen zunehmend ans Mittelmeer und in tropische Länder — UV-Kleidung als Reiseessential"
+    },
+    {
+      "keyword": "UV Standard 801 Jacke Damen",
+      "keyword_en": "UV Standard 801 jacket women",
+      "search_volume_trend": "rising",
+      "growth_rate": "58% YoY",
+      "purchase_intent_signals": ["UV Standard 801", "zertifiziert", "kaufen", "Hohenstein"],
+      "content_creation_volume": "low",
+      "related_hashtags": ["#UVStandard801", "#zertifiziert", "#UVSchutz"],
+      "seasonal_peak": ["April", "Mai", "Juni"],
+      "category_relevance": ["UV_Schutzkleidung", "Zertifizierung", "Premium"],
+      "platform_strength": {"amazon_de": "medium", "zalando_de": "low"},
+      "notes": "Nischensuche aber sehr kaufintensiv — wer UV Standard 801 hat, sollte es prominent im Titel nennen"
+    }
+  ]
+}

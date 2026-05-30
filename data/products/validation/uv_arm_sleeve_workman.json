@@ -1,0 +1,22 @@
+{
+  "title": "Women's Breathable UV-Cut Arm Sleeves with Thumb Holes",
+  "description": "A pair of women's UV arm sleeves based on WORKMAN's breathable UV-cut arm sleeves. The official page highlights UV-cut protection, moisture release, cool-touch comfort, 4-way stretch, thumb-hole style hand coverage, and use across commuting, driving, outings, and sports spectating.",
+  "materials": ["75% Nylon", "15% Cupra", "10% Polyurethane"],
+  "certifications": ["UV Cut"],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Women's long UV arm sleeves in neutral colors, slim close-fit silhouette, thumb-hole coverage, driving and commute sun-protection scene",
+  "price_usd": 9.9,
+  "cluster": "uv_close_to_skin_wearables",
+  "product_family": "arm_sleeve",
+  "function_tags": ["uv_protection", "cool_touch", "stretch"],
+  "use_case_tags": ["driving", "commute", "outdoor_walk", "sports"],
+  "source_urls": [
+    "https://workman.jp/shop/g/g2300048272017/"
+  ],
+  "validation_notes": {
+    "why_in_set": "是典型 wearable accessory，可验证同属 UV 防护但与 hoodie / shirt 不同的内容策略是否能被区分",
+    "expected_overlap": ["UV protection proof", "cool-touch functional wording", "summer outdoor usage"],
+    "expected_difference": ["不应复用上衣类版型、材质成分展示和尺码表达，应突出 arm coverage、thumb-hole、driving use"]
+  }
+}

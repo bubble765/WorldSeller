@@ -1,0 +1,22 @@
+{
+  "title": "Men's DRY-EX UV Protection Full-Zip Hoodie",
+  "description": "A men's full-zip UV hoodie inspired by UNIQLO DRY-EX UV Protection Full-Zip Hoodie. The product emphasizes UV protection, breathable mesh fabric, quick-drying DRY-EX performance, ultra-stretch movement, and zip side pockets for active commuting or exercise.",
+  "materials": ["Polyester performance knit", "Breathable mesh panels"],
+  "certifications": ["UV Protection"],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Men's technical zip hoodie, sporty silhouette, mesh performance fabric, side zip pockets, active outdoor running or commute scenario",
+  "price_usd": 49.9,
+  "cluster": "uv_commute_apparel_accessories",
+  "product_family": "outerwear",
+  "function_tags": ["uv_protection", "quick_dry", "stretch"],
+  "use_case_tags": ["commute", "sports", "dailywear"],
+  "source_urls": [
+    "https://www.uniqlo.com/us/en/products/E465203-000/02"
+  ],
+  "validation_notes": {
+    "why_in_set": "与女款 UV 外套同簇但受众不同，可验证国家经验是否保留、性别与使用场景经验是否分化",
+    "expected_overlap": ["UV claim caution", "breathability", "commute and outdoor use"],
+    "expected_difference": ["Germany 可能更强调 technical specs，Japan 可能更强调 daily use 与夏季体感，但不应直接复用女装体型遮盖表达"]
+  }
+}

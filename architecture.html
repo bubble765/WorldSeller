@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WorldSeller — 系统架构图 & Workflow</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', 'PingFang SC', system-ui, sans-serif;
+      background: #0F0F1A;
+      color: #F1F5F9;
+      min-height: 100vh;
+    }
+
+    /* ─── Header ─── */
+    header {
+      padding: 32px 48px 0;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #6366F1, #A78BFA);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.5px;
+    }
+    .logo-sub { font-size: 13px; color: #64748B; margin-left: 4px; font-weight: 400; }
+
+    /* ─── Section Title ─── */
+    .section {
+      padding: 40px 48px;
+    }
+    .section-title {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #6366F1;
+      margin-bottom: 8px;
+    }
+    .section-heading {
+      font-size: 28px;
+      font-weight: 700;
+      color: #F1F5F9;
+      margin-bottom: 32px;
+    }
+
+    /* ─── Workflow ─── */
+    .workflow-container {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      position: relative;
+    }
+
+    /* Step row */
+    .step-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+      position: relative;
+    }
+    .step-left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 48px;
+      flex-shrink: 0;
+    }
+    .step-num {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 15px;
+      flex-shrink: 0;
+      z-index: 2;
+      position: relative;
+    }
+    .step-line {
+      width: 2px;
+      flex: 1;
+      min-height: 32px;
+      background: linear-gradient(to bottom, rgba(99,102,241,0.5), rgba(99,102,241,0.1));
+      margin-top: 4px;
+    }
+    .step-content {
+      flex: 1;
+      padding-bottom: 36px;
+    }
+    .step-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .step-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .step-desc {
+      font-size: 13px;
+      color: #94A3B8;
+      line-height: 1.7;
+      max-width: 600px;
+    }
+    .step-output {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(99,102,241,0.12);
+      border: 1px solid rgba(99,102,241,0.3);
+      color: #A78BFA;
+    }
+
+    /* Parallel grid for Step 4 */
+    .parallel-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .country-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 14px 12px;
+      text-align: center;
+      transition: border-color 0.2s;
+    }
+    .country-card:hover { border-color: rgba(99,102,241,0.4); }
+    .country-flag { font-size: 28px; margin-bottom: 6px; }
+    .country-name { font-size: 12px; font-weight: 600; color: #F1F5F9; margin-bottom: 4px; }
+    .country-skills { font-size: 10px; color: #64748B; line-height: 1.5; }
+
+    /* Skill tags */
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .skill-tag {
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      background: rgba(16,185,129,0.1);
+      border: 1px solid rgba(16,185,129,0.25);
+      color: #10B981;
+    }
+
+    /* ─── Architecture Diagram ─── */
+    .arch-diagram {
+      background: rgba(255,255,255,0.025);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 20px;
+      padding: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+    .arch-diagram::before {
+      content: '';
+      position: absolute;
+      top: -80px; left: -80px;
+      width: 300px; height: 300px;
+      background: radial-gradient(circle, rgba(99,102,241,0.08), transparent 70%);
+      pointer-events: none;
+    }
+
+    .arch-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .arch-box {
+      border-radius: 12px;
+      padding: 14px 20px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 600;
+      position: relative;
+      min-width: 120px;
+    }
+    .arch-box.frontend {
+      background: rgba(99,102,241,0.15);
+      border: 1px solid rgba(99,102,241,0.4);
+      color: #A78BFA;
+    }
+    .arch-box.api {
+      background: rgba(59,130,246,0.12);
+      border: 1px solid rgba(59,130,246,0.35);
+      color: #60A5FA;
+    }
+    .arch-box.workflow {
+      background: rgba(139,92,246,0.12);
+      border: 1px solid rgba(139,92,246,0.35);
+      color: #C4B5FD;
+    }
+    .arch-box.agent {
+      background: rgba(16,185,129,0.1);
+      border: 1px solid rgba(16,185,129,0.3);
+      color: #34D399;
+    }
+    .arch-box.skill {
+      background: rgba(245,158,11,0.1);
+      border: 1px solid rgba(245,158,11,0.25);
+      color: #FCD34D;
+      font-size: 11px;
+      padding: 10px 14px;
+      min-width: 90px;
+    }
+    .arch-box.data {
+      background: rgba(239,68,68,0.08);
+      border: 1px solid rgba(239,68,68,0.2);
+      color: #FCA5A5;
+      font-size: 11px;
+      padding: 10px 14px;
+      min-width: 90px;
+    }
+    .arch-box.output {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: #94A3B8;
+      font-size: 11px;
+      padding: 10px 16px;
+    }
+
+    .arch-arrow {
+      font-size: 18px;
+      color: #475569;
+    }
+    .arch-arrow.down {
+      display: flex;
+      justify-content: center;
+      font-size: 20px;
+      color: #475569;
+      margin: 4px 0;
+    }
+
+    .arch-label {
+      font-size: 10px;
+      color: #64748B;
+      text-align: center;
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .arch-divider {
+      border: none;
+      border-top: 1px dashed rgba(255,255,255,0.06);
+      margin: 20px 0;
+    }
+
+    /* Layer labels */
+    .layer-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #475569;
+      margin-bottom: 10px;
+      padding-left: 4px;
+    }
+
+    /* ─── Tech Stack ─── */
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .tech-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 14px;
+      padding: 20px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .tech-card:hover {
+      background: rgba(255,255,255,0.05);
+      border-color: rgba(99,102,241,0.3);
+    }
+    .tech-layer { font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #6366F1; margin-bottom: 6px; }
+    .tech-name { font-size: 16px; font-weight: 700; color: #F1F5F9; margin-bottom: 4px; }
+    .tech-desc { font-size: 12px; color: #64748B; line-height: 1.6; }
+
+    /* ─── Debate Timeline ─── */
+    .debate-timeline {
+      display: flex;
+      gap: 0;
+      position: relative;
+      margin-top: 8px;
+    }
+    .debate-step {
+      flex: 1;
+      text-align: center;
+      position: relative;
+    }
+    .debate-step::after {
+      content: '→';
+      position: absolute;
+      right: -8px;
+      top: 18px;
+      color: #475569;
+      font-size: 16px;
+    }
+    .debate-step:last-child::after { display: none; }
+    .debate-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin: 0 auto 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 13px;
+      background: rgba(99,102,241,0.15);
+      border: 2px solid rgba(99,102,241,0.4);
+      color: #A78BFA;
+    }
+    .debate-label { font-size: 11px; font-weight: 600; color: #F1F5F9; margin-bottom: 3px; }
+    .debate-sub { font-size: 10px; color: #64748B; }
+
+    /* ─── Footer ─── */
+    footer {
+      padding: 32px 48px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #475569;
+      font-size: 12px;
+    }
+
+    /* Colors per step */
+    .c-purple .step-num { background: linear-gradient(135deg,#6366F1,#8B5CF6); color: white; box-shadow: 0 0 20px rgba(99,102,241,0.4); }
+    .c-purple .step-label { color: #8B5CF6; }
+    .c-blue .step-num { background: linear-gradient(135deg,#3B82F6,#6366F1); color: white; box-shadow: 0 0 20px rgba(59,130,246,0.3); }
+    .c-blue .step-label { color: #60A5FA; }
+    .c-green .step-num { background: linear-gradient(135deg,#10B981,#059669); color: white; box-shadow: 0 0 20px rgba(16,185,129,0.3); }
+    .c-green .step-label { color: #10B981; }
+    .c-amber .step-num { background: linear-gradient(135deg,#F59E0B,#D97706); color: white; box-shadow: 0 0 20px rgba(245,158,11,0.3); }
+    .c-amber .step-label { color: #F59E0B; }
+    .c-rose .step-num { background: linear-gradient(135deg,#EF4444,#DC2626); color: white; box-shadow: 0 0 20px rgba(239,68,68,0.3); }
+    .c-rose .step-label { color: #F87171; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">WorldSeller <span class="logo-sub">架构图 & Workflow</span></div>
+</header>
+
+<!-- ══════════════════════════════════════════
+     Section 1: End-to-End Workflow
+══════════════════════════════════════════ -->
+<div class="section">
+  <div class="section-title">Section 01</div>
+  <div class="section-heading">端到端 Workflow（6步骤）</div>
+
+  <div class="workflow-container">
+
+    <!-- Step 1 -->
+    <div class="step-row c-purple">
+      <div class="step-left">
+        <div class="step-num">1</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step-content">
+        <div class="step-label">User Input</div>
+        <div class="step-title">商品上传</div>
+        <div class="step-desc">
+          用户通过 Web 界面输入商品信息：标题、图片描述、材质、颜色、尺寸、成本价格、目标电商平台（Amazon/TikTok Shop）、目标国家（美/日/法/德/阿联酋）。支持一键加载「女士防晒开衫」Demo 数据。
+        </div>
+        <div class="step-output">📦 ProductInput JSON</div>
+      </div>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="step-row c-blue">
+      <div class="step-left">
+        <div class="step-num">2</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step-content">
+        <div class="step-label">Agent 1 · 商品理解</div>
+        <div class="step-title">商品理解 Agent</div>
+        <div class="step-desc">
+          调用 <strong>product-intake-skill</strong>，将原始商品输入解析为结构化 ProductProfile，提取品类定位、核心卖点、风险敏感声明（如"防晒"功效声明）。输出结果经 Pydantic v2 强类型校验，不合法则自动重试（最多2次）。
+        </div>
+        <div class="skill-tags">
+          <span class="skill-tag">product-intake-skill</span>
+        </div>
+        <div class="step-output">🧠 ProductProfile</div>
+      </div>
+    </div>
+
+    <!-- Step 3 -->
+    <div class="step-row c-purple">
+      <div class="step-left">
+        <div class="step-num">3</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step-content">
+        <div class="step-label">Agent 3 · 总监分发</div>
+        <div class="step-title">全球运营总监 — 任务分发</div>
+        <div class="step-desc">
+          全球运营总监 Agent 读取 ProductProfile，为每个目标国家生成专属 CountryTaskPackage，包含本国的市场背景、分析重点、风险关注点、内容风格要求。通过 LangGraph <code>Send</code> API 触发并行 fan-out。
+        </div>
+        <div class="step-output">📋 CountryTaskPackage × 5</div>
+      </div>
+    </div>
+
+    <!-- Step 4 -->
+    <div class="step-row c-green">
+      <div class="step-left">
+        <div class="step-num">4</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step-content">
+        <div class="step-label">Agent 2 × 5 · 并行执行</div>
+        <div class="step-title">五国专家 Agent — 并行分析</div>
+        <div class="step-desc">
+          五个国家专家 Agent 同步并行运行，每个 Agent 顺序调用4个 Skill，最终输出 CountryLaunchPlan。每国方案含主打定位、Listing、短视频脚本、风险清单，且至少3条来源可追溯的 Evidence。
+        </div>
+        <div class="parallel-grid">
+          <div class="country-card">
+            <div class="country-flag">🇺🇸</div>
+            <div class="country-name">美国</div>
+            <div class="country-skills">Amazon / TikTok<br/>UGC 文化导向</div>
+          </div>
+          <div class="country-card">
+            <div class="country-flag">🇯🇵</div>
+            <div class="country-name">日本</div>
+            <div class="country-skills">乐天 / Amazon JP<br/>精细化功效导向</div>
+          </div>
+          <div class="country-card">
+            <div class="country-flag">🇫🇷</div>
+            <div class="country-name">法国</div>
+            <div class="country-skills">欧盟广告法<br/>生活美学导向</div>
+          </div>
+          <div class="country-card">
+            <div class="country-flag">🇩🇪</div>
+            <div class="country-name">德国</div>
+            <div class="country-skills">欧盟认证要求<br/>理性参数导向</div>
+          </div>
+          <div class="country-card">
+            <div class="country-flag">🇦🇪</div>
+            <div class="country-name">阿联酋</div>
+            <div class="country-skills">伊斯兰文化<br/>保守穿搭导向</div>
+          </div>
+        </div>
+        <div class="skill-tags" style="margin-top:14px;">
+          <span class="skill-tag">trend-matching-skill</span>
+          <span class="skill-tag">competitor-review-mining-skill</span>
+          <span class="skill-tag">cultural-risk-review-skill</span>
+          <span class="skill-tag">localized-content-skill</span>
+        </div>
+        <div class="step-output">🌍 CountryLaunchPlan × 5</div>
+      </div>
+    </div>
+
+    <!-- Step 5 -->
+    <div class="step-row c-amber">
+      <div class="step-left">
+        <div class="step-num">5</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step-content">
+        <div class="step-label">Agent 3 · 总监辩论</div>
+        <div class="step-title">全球运营总监 — 4轮结构化辩论</div>
+        <div class="step-desc">
+          汇集五国方案，总监发起4轮追问辩论：每轮聚焦一个维度（机会规模、风险阻塞、素材可行性、优先级冲突），国家专家对质提供补充证据，总监最终裁决市场优先级排序和上市策略。
+        </div>
+        <div style="margin-top: 16px;">
+          <div class="debate-timeline">
+            <div class="debate-step">
+              <div class="debate-circle">R1</div>
+              <div class="debate-label">机会规模</div>
+              <div class="debate-sub">趋势与市场潜力</div>
+            </div>
+            <div class="debate-step">
+              <div class="debate-circle">R2</div>
+              <div class="debate-label">风险阻塞</div>
+              <div class="debate-sub">合规与文化障碍</div>
+            </div>
+            <div class="debate-step">
+              <div class="debate-circle">R3</div>
+              <div class="debate-label">素材可行性</div>
+              <div class="debate-sub">内容制作成本</div>
+            </div>
+            <div class="debate-step">
+              <div class="debate-circle">R4</div>
+              <div class="debate-label">最终裁决</div>
+              <div class="debate-sub">优先级排序锁定</div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-tags" style="margin-top:14px;">
+          <span class="skill-tag">global-launch-decision-skill</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 6 -->
+    <div class="step-row c-rose">
+      <div class="step-left">
+        <div class="step-num">6</div>
+      </div>
+      <div class="step-content">
+        <div class="step-label">Output</div>
+        <div class="step-title">输出 GlobalLaunchPlan + 报告</div>
+        <div class="step-desc">
+          输出完整 GlobalLaunchPlan：五国优先级排序（1-5）、市场对比矩阵、辩论摘要、一周执行任务日历。前端渲染6个页面，支持一键导出 Markdown 格式完整报告。
+        </div>
+        <div class="step-output">🏆 GlobalLaunchPlan + Markdown 报告</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     Section 2: System Architecture
+══════════════════════════════════════════ -->
+<div class="section" style="padding-top: 0;">
+  <div class="section-title">Section 02</div>
+  <div class="section-heading">系统架构图</div>
+
+  <div class="arch-diagram">
+
+    <!-- Frontend -->
+    <div class="layer-label">前端层 Frontend</div>
+    <div class="arch-row">
+      <div class="arch-box frontend">Next.js 14<br/><span style="font-size:10px;opacity:0.7">App Router + TypeScript</span></div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-box frontend">shadcn/ui<br/><span style="font-size:10px;opacity:0.7">Tailwind CSS 组件</span></div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-box frontend">EventSource<br/><span style="font-size:10px;opacity:0.7">SSE 实时进度</span></div>
+    </div>
+
+    <div class="arch-arrow down">↕ REST API + SSE</div>
+
+    <!-- API Layer -->
+    <div class="layer-label">API 层 Backend</div>
+    <div class="arch-row">
+      <div class="arch-box api">FastAPI<br/><span style="font-size:10px;opacity:0.7">POST /products</span></div>
+      <div class="arch-box api">FastAPI<br/><span style="font-size:10px;opacity:0.7">POST /workflow/start</span></div>
+      <div class="arch-box api">FastAPI<br/><span style="font-size:10px;opacity:0.7">GET /workflow/stream</span></div>
+      <div class="arch-box api">FastAPI<br/><span style="font-size:10px;opacity:0.7">GET /reports/markdown</span></div>
+    </div>
+
+    <div class="arch-arrow down">↓</div>
+
+    <!-- Workflow -->
+    <div class="layer-label">编排层 LangGraph Workflow</div>
+    <div class="arch-row">
+      <div class="arch-box workflow" style="min-width:180px;">product_node<br/><span style="font-size:10px;opacity:0.7">商品理解节点</span></div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-box workflow" style="min-width:180px;">director_dispatch<br/><span style="font-size:10px;opacity:0.7">总监分发节点</span></div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-box workflow" style="min-width:200px;">parallel_experts<br/><span style="font-size:10px;opacity:0.7">Send API fan-out × 5</span></div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-box workflow" style="min-width:180px;">director_debate<br/><span style="font-size:10px;opacity:0.7">条件边循环4轮</span></div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-box workflow" style="min-width:140px;">output_node<br/><span style="font-size:10px;opacity:0.7">写库+报告</span></div>
+    </div>
+
+    <div class="arch-arrow down">↓</div>
+
+    <!-- Agent Layer -->
+    <div class="layer-label">Agent 层</div>
+    <div class="arch-row">
+      <div class="arch-box agent">商品理解 Agent<br/><span style="font-size:10px;opacity:0.7">product_agent.py</span></div>
+      <div class="arch-box agent">国家专家 Agent × 5<br/><span style="font-size:10px;opacity:0.7">country_expert_agent.py</span></div>
+      <div class="arch-box agent">全球运营总监 Agent<br/><span style="font-size:10px;opacity:0.7">director_agent.py</span></div>
+    </div>
+
+    <div class="arch-arrow down">↓</div>
+
+    <!-- Skill Layer -->
+    <div class="layer-label">Skill 层（6个核心 Skill）</div>
+    <div class="arch-row" style="flex-wrap:wrap;gap:10px;">
+      <div class="arch-box skill">product-intake-skill</div>
+      <div class="arch-box skill">trend-matching-skill</div>
+      <div class="arch-box skill">competitor-review-mining-skill</div>
+      <div class="arch-box skill">cultural-risk-review-skill</div>
+      <div class="arch-box skill">localized-content-skill</div>
+      <div class="arch-box skill">global-launch-decision-skill</div>
+    </div>
+
+    <div class="arch-arrow down">↓</div>
+
+    <!-- Data Layer -->
+    <div class="layer-label">数据层 Data &amp; Knowledge</div>
+    <div class="arch-row" style="flex-wrap:wrap;gap:10px;">
+      <div class="arch-box data">五国 CountryProfile<br/>JSON</div>
+      <div class="arch-box data">知识库 MD<br/>→ ChromaDB</div>
+      <div class="arch-box data">离线趋势包<br/>JSON × 5</div>
+      <div class="arch-box data">竞品评论样本<br/>JSON × 5</div>
+      <div class="arch-box data">平台规则<br/>risk_taxonomy.md</div>
+      <div class="arch-box data">SQLite<br/>商品 &amp; 任务记录</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     Section 3: Tech Stack
+══════════════════════════════════════════ -->
+<div class="section" style="padding-top: 0;">
+  <div class="section-title">Section 03</div>
+  <div class="section-heading">技术栈总览</div>
+
+  <div class="tech-grid">
+    <div class="tech-card">
+      <div class="tech-layer">前端</div>
+      <div class="tech-name">Next.js 14</div>
+      <div class="tech-desc">App Router + TypeScript，shadcn/ui + Tailwind CSS，EventSource 接收 SSE 流式进度，6个核心页面。</div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-layer">后端</div>
+      <div class="tech-name">FastAPI + Python 3.11</div>
+      <div class="tech-desc">异步支持，Pydantic v2 强类型校验，EventSourceResponse SSE 推送，SQLAlchemy + SQLite ORM。</div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-layer">编排</div>
+      <div class="tech-name">LangGraph 0.2+</div>
+      <div class="tech-desc">StateGraph 固定有向图，Send API 并行 fan-out，条件边辩论循环，内置 Checkpoint 断点恢复。</div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-layer">LLM</div>
+      <div class="tech-name">GPT-4o + GPT-4o-mini</div>
+      <div class="tech-desc">总监层用 GPT-4o（推理+决策），专家层用 GPT-4o-mini（结构化生成，成本控制），LangChain 统一接口。</div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-layer">知识库</div>
+      <div class="tech-name">ChromaDB + Markdown</div>
+      <div class="tech-desc">结构化 JSON Profile 直读，长篇知识库 MD 经向量化入 ChromaDB，相似度阈值降级策略。</div>
+    </div>
+    <div class="tech-card">
+      <div class="tech-layer">数据库</div>
+      <div class="tech-name">SQLite + SQLAlchemy</div>
+      <div class="tech-desc">MVP 阶段轻量存储商品记录、workflow 任务状态、市场洞察积累，无需额外服务。</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div>WorldSeller — 系统架构图 &amp; Workflow 可视化</div>
+  <div>Generated by CodeBuddy · May 2026</div>
+</footer>
+
+</body>
+</html>

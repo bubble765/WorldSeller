@@ -1,0 +1,19 @@
+{
+  "title": "Insulated Lunch Pot with Two Compartments",
+  "description": "A 500 ml insulated lunch pot inspired by the Mepal Ellipse insulated lunch pot. The source product keeps food hot for about 6-8 hours or cold for about 12 hours, has two separate compartments with twist lids, stays cool and dry on the outside, and is leakproof for travel.",
+  "materials": ["PP", "Stainless Steel", "PCTG"],
+  "certifications": [],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Compact insulated food jar with two twist-lid compartments, clean travel meal prep styling, hot soup and cold yogurt carry scenarios",
+  "price_usd": 34.99,
+  "cluster": "lunch_to_go_containers",
+  "source_urls": [
+    "https://www.mepal.com/us/insulated-lunch-pot-ellipse-vivid-blue-107647010100"
+  ],
+  "validation_notes": {
+    "why_in_set": "与便当碗同簇但功能重点转向保温保冷，可验证 pattern 是否能复用“密封/通勤”而不误写成普通餐盒",
+    "expected_overlap": ["portable lunch", "leakproof", "commute use"],
+    "expected_difference": ["应新增 thermal retention、two-compartment hot/cold separation，而不是只写 bento tray"]
+  }
+}

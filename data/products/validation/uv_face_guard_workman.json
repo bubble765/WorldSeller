@@ -1,0 +1,22 @@
+{
+  "title": "Women's Cool UV Sunshade Face Guard",
+  "description": "A women's UV face guard based on WORKMAN's cool UV sunshade face guard. The official page highlights UPF 50+ UV cut, heat shielding, cool-touch comfort, quick-dry performance, stretch fit, and large-area coverage from below the eyes to the shoulder area for outdoor work and sports.",
+  "materials": ["52% Nylon", "48% Polyester"],
+  "certifications": ["UPF 50+"],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Women's sunshade face guard in light neutral tones, close-fit stretch fabric, neck and lower-face coverage, cycling and outdoor summer scene",
+  "price_usd": 12.9,
+  "cluster": "uv_close_to_skin_wearables",
+  "product_family": "accessory_textile",
+  "function_tags": ["uv_protection", "heat_shield", "cool_touch", "quick_dry", "stretch"],
+  "use_case_tags": ["cycling", "outdoor_work", "travel", "outdoor_walk"],
+  "source_urls": [
+    "https://workman.jp/shop/g/g2300048175011/"
+  ],
+  "validation_notes": {
+    "why_in_set": "与帽子、袖套同属 wearable accessory，但覆盖范围和场景更极端，可验证 Japan / Germany 对 face-covering 类内容是否分化",
+    "expected_overlap": ["UV and heat-shield claim caution", "summer outdoor practicality"],
+    "expected_difference": ["应出现 face / neck coverage、quick-dry、outdoor-work friendliness，而不是 generic fashion outerwear copy"]
+  }
+}

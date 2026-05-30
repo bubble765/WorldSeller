@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "target_markets": ["Japan", "Germany"],
+  "clusters": [
+    {
+      "cluster_id": "uv_outerwear_layers",
+      "goal": "验证 Japan / Germany 在 UV 防护服饰上的国家经验是否能跨 outerwear / top 邻近品类复用，同时避免把运动、通勤、版型表达完全模板化",
+      "files": [
+        "uv_womens_mesh_hoodie.json",
+        "uv_mens_dryex_hoodie.json",
+        "uv_womens_pocketable_parka.json",
+        "uv_womens_long_sleeve_shirt.json"
+      ]
+    },
+    {
+      "cluster_id": "uv_close_to_skin_wearables",
+      "goal": "验证同属 apparel-only 范围内，贴身层与 wearable accessories 是否能共享 UV / 冷感 / 数值证明经验，同时保留各自的场景差异",
+      "files": [
+        "uv_womens_airism_long_sleeve_tshirt.json",
+        "uv_packable_hat.json",
+        "uv_arm_sleeve_workman.json",
+        "uv_face_guard_workman.json"
+      ]
+    }
+  ]
+}

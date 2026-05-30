@@ -1,0 +1,19 @@
+{
+  "title": "Bento Lunch Bowl with Leakproof Compartments",
+  "description": "A 1.5 L bento lunch bowl based on the Mepal Vita Bento-Lunchbowl. The product includes a screw-on lid, airtight and leakproof closure, a divided tray, a removable small bento container for dips or toppings, and microwave and dishwasher compatibility.",
+  "materials": ["PP", "Silicone"],
+  "certifications": ["BPA-free"],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Round lunch bowl with screw lid, internal divided tray and small removable topping container, clean office lunch and commute bag scenario",
+  "price_usd": 24.99,
+  "cluster": "lunch_to_go_containers",
+  "source_urls": [
+    "https://www.mepal.com/de/bento-lunchbowl-mepal-vita-vivid-blue-105830010100"
+  ],
+  "validation_notes": {
+    "why_in_set": "便当碗适合验证 Japan 对分隔、通勤便携表达，以及 Germany 对材料、密封、可微波规格表达",
+    "expected_overlap": ["leakproof", "separated compartments", "commute lunch use"],
+    "expected_difference": ["Japan 可能更看重便当文化与通勤使用场景，Germany 更强调 material/spec clarity"]
+  }
+}

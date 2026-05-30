@@ -1,0 +1,112 @@
+{
+  "market": "japan",
+  "data_period": "2024-Q4 to 2025-Q2",
+  "data_source": "offline_sample",
+  "data_source_note": "Based on Amazon Japan bestseller data, Rakuten ranking data, LDK magazine product tests, JMA UV data 2025",
+  "trends": [
+    {
+      "keyword": "着る日焼け止め",
+      "keyword_en": "wearable sunscreen",
+      "search_volume_trend": "rising",
+      "growth_rate": "41% YoY",
+      "purchase_intent_signals": ["購入", "おすすめ", "人気", "ランキング"],
+      "content_creation_volume": "very_high",
+      "related_hashtags": ["#着る日焼け止め", "#UVカット", "#日焼け対策", "#紫外線対策"],
+      "seasonal_peak": ["4月", "5月", "6月", "7月"],
+      "category_relevance": ["UV防護服", "夏季アパレル", "スキンケア隣接"],
+      "platform_strength": {"amazon_jp": "very_high", "rakuten": "very_high"},
+      "notes": "最強のブランドコンセプトワード。美白スキンケアブランドとの親和性が高い"
+    },
+    {
+      "keyword": "UVカット カーディガン 接触冷感",
+      "keyword_en": "UV cut cardigan contact cooling",
+      "search_volume_trend": "rising",
+      "growth_rate": "35% YoY",
+      "purchase_intent_signals": ["購入", "おすすめ", "ひんやり", "涼しい"],
+      "content_creation_volume": "high",
+      "related_hashtags": ["#UVカット", "#接触冷感", "#夏コーデ", "#通勤コーデ"],
+      "seasonal_peak": ["5月", "6月", "7月", "8月"],
+      "category_relevance": ["UV防護服", "冷感アパレル", "通勤ファッション"],
+      "platform_strength": {"amazon_jp": "very_high", "rakuten": "high"},
+      "notes": "UVカット×接触冷感の組み合わせが最も検索される複合キーワード"
+    },
+    {
+      "keyword": "体型カバー 羽織り 夏",
+      "keyword_en": "body cover light outer layer summer",
+      "search_volume_trend": "stable_high",
+      "growth_rate": "19% YoY",
+      "purchase_intent_signals": ["購入", "二の腕", "お尻が隠れる", "体型"],
+      "content_creation_volume": "high",
+      "related_hashtags": ["#体型カバー", "#羽織り", "#夏コーデ", "#二の腕カバー"],
+      "seasonal_peak": ["4月", "5月", "6月", "7月", "8月"],
+      "category_relevance": ["ファッション", "体型カバー", "夏アパレル"],
+      "platform_strength": {"amazon_jp": "high", "rakuten": "very_high"},
+      "notes": "楽天での感情訴求コピーと相性が良い。二の腕カバーは特に強い購買動機"
+    },
+    {
+      "keyword": "通勤 UVカット 薄手",
+      "keyword_en": "commute UV cut thin",
+      "search_volume_trend": "rising",
+      "growth_rate": "27% YoY",
+      "purchase_intent_signals": ["通勤", "オフィス", "購入", "おすすめ"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#通勤コーデ", "#OLコーデ", "#UVカット", "#オフィスカジュアル"],
+      "seasonal_peak": ["4月", "5月", "6月"],
+      "category_relevance": ["通勤ファッション", "UV防護服", "オフィスカジュアル"],
+      "platform_strength": {"amazon_jp": "high", "rakuten": "high"},
+      "notes": "冷房対策との組み合わせが日本独自の購買動機。通勤×UV×冷房の三重訴求が効果的"
+    },
+    {
+      "keyword": "UPF50+ 洗濯後も効果持続",
+      "keyword_en": "UPF50+ effect maintained after washing",
+      "search_volume_trend": "rising",
+      "growth_rate": "33% YoY",
+      "purchase_intent_signals": ["洗濯", "耐久性", "長持ち", "購入"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#UPF50", "#UVカット", "#耐久性"],
+      "seasonal_peak": ["3月", "4月", "5月"],
+      "category_relevance": ["UV防護服", "品質訴求"],
+      "platform_strength": {"amazon_jp": "medium", "rakuten": "medium"},
+      "notes": "LDKテストで洗濯後のUV機能低下が問題視されて以来、耐久性への関心が高まっている"
+    },
+    {
+      "keyword": "アイスシルク カーディガン レディース",
+      "keyword_en": "ice silk cardigan ladies",
+      "search_volume_trend": "rising",
+      "growth_rate": "48% YoY",
+      "purchase_intent_signals": ["購入", "ひんやり", "涼しい", "おすすめ"],
+      "content_creation_volume": "high",
+      "related_hashtags": ["#アイスシルク", "#接触冷感", "#夏コーデ"],
+      "seasonal_peak": ["5月", "6月", "7月", "8月"],
+      "category_relevance": ["冷感アパレル", "UV防護服", "夏ファッション"],
+      "platform_strength": {"amazon_jp": "high", "rakuten": "high"},
+      "notes": "FLYLIN等の新規参入ブランドがアイスシルクで差別化。素材ストーリーが有効"
+    },
+    {
+      "keyword": "指穴付き UVカット カーディガン",
+      "keyword_en": "thumb hole UV cut cardigan",
+      "search_volume_trend": "stable",
+      "growth_rate": "12% YoY",
+      "purchase_intent_signals": ["指穴", "手首", "購入"],
+      "content_creation_volume": "low",
+      "related_hashtags": ["#指穴付き", "#UVカット", "#日焼け対策"],
+      "seasonal_peak": ["5月", "6月", "7月"],
+      "category_relevance": ["UV防護服", "機能性アパレル"],
+      "platform_strength": {"amazon_jp": "medium", "rakuten": "low"},
+      "notes": "手首まで完全カバーを求める層に刺さる機能。タイトルへの記載で差別化可能"
+    },
+    {
+      "keyword": "美白対策 UV カーディガン",
+      "keyword_en": "whitening UV cardigan",
+      "search_volume_trend": "stable_high",
+      "growth_rate": "15% YoY",
+      "purchase_intent_signals": ["美白", "白肌", "購入", "スキンケア"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#美白", "#白肌", "#UVカット", "#スキンケア"],
+      "seasonal_peak": ["4月", "5月", "6月"],
+      "category_relevance": ["スキンケア隣接", "UV防護服", "美容"],
+      "platform_strength": {"amazon_jp": "medium", "rakuten": "high"},
+      "notes": "楽天での美白ブランドポジショニングと相性が良い。シロノサクラ等の成功事例あり"
+    }
+  ]
+}

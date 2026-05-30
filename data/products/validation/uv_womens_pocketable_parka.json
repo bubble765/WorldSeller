@@ -1,0 +1,22 @@
+{
+  "title": "Women's Pocketable UV Protection Parka",
+  "description": "A lightweight women's UV parka based on UNIQLO's Pocketable UV Protection Parka. The official product highlights a relaxed oversized silhouette, UV protection, light water repellency for mild rain, a brimmed hood for extra coverage, and a packable design with a storage pouch for commuting, travel, and outdoor layering.",
+  "materials": ["100% Polyester", "50% recycled polyester fiber"],
+  "certifications": ["UPF 50+", "JIS L 1925:2019 aligned UV protection"],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Women's lightweight hooded parka with brimmed hood, smooth woven shell, travel pouch, neutral commuter styling, city walk and outdoor layering scene",
+  "price_usd": 49.9,
+  "cluster": "uv_outerwear_layers",
+  "product_family": "outerwear",
+  "function_tags": ["uv_protection", "packable", "water_repellent"],
+  "use_case_tags": ["commute", "travel", "outdoor_walk"],
+  "source_urls": [
+    "https://www.uniqlo.com/us/en/products/E485671-000/00"
+  ],
+  "validation_notes": {
+    "why_in_set": "与 mesh hoodie / dry-ex hoodie 同属 outerwear，但面料、轮廓和卖点结构不同，可验证 apparel 一级 memory 是否跨相邻外套稳定迁移",
+    "expected_overlap": ["UV claim handling", "commute portability", "lightweight summer layering"],
+    "expected_difference": ["应更强调 packable、hood coverage、water-repellent，而不是直接复用 mesh cooling 或 active sports 表述"]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Women's UV Protection Long-Sleeve Shirt",
+  "description": "A women's UV long-sleeve shirt based on UNIQLO's UV Protection Long-Sleeve Shirt. The official product emphasizes supple rayon-blend drape, UV protection, wrinkle resistance, two flap pockets, and a relaxed fit that works both as a shirt and as a light outer layer.",
+  "materials": ["70% Polyester", "30% Rayon", "56% recycled polyester fiber"],
+  "certifications": ["UV Protection"],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Women's relaxed long-sleeve UV shirt with soft drape, flap chest pockets, minimal clean silhouette, office commute and casual layering styling",
+  "price_usd": 39.9,
+  "cluster": "uv_outerwear_layers",
+  "product_family": "top",
+  "function_tags": ["uv_protection"],
+  "use_case_tags": ["commute", "office_casual", "travel"],
+  "source_urls": [
+    "https://www.uniqlo.com/us/en/products/E456158-000/00"
+  ],
+  "validation_notes": {
+    "why_in_set": "可验证 outerwear 经验迁移到 shirt/top 时是否会过拟合，同时测试 Germany 对材质和版型表达是否仍然稳定",
+    "expected_overlap": ["UV claim caution", "light summer layering", "commute use"],
+    "expected_difference": ["不应继续复用 hoodie 的 hood/zip/sports 表达，应更偏 drape、shirt-as-layer、office casual"]
+  }
+}

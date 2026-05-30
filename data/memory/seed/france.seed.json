@@ -1,0 +1,63 @@
+{
+  "market": "France",
+  "seed_version": "1.0",
+  "description": "Mémoire initiale simulant les insights de l'expert France après analyse de plusieurs produits de protection solaire",
+  "seed_insights": [
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "Le positionnement gagnant en France est 'protection sans sacrifier le style' — les consommatrices françaises refusent de choisir entre protection UV et élégance. Les produits qui résolvent cette tension (look mode + UPF 50+) occupent un white space entre Ker Sun (trop technique) et Amazon Essentials (trop basique).",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "La légèreté ('léger', 'respirant') est l'objection principale à lever en France. Les produits qui adressent 'trop chaud en été' dans le titre ou les bullets convertissent mieux. ELLE France juin 2025 a consacré un article aux vêtements anti-UV — signal d'entrée dans le mainstream.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "La certification OEKO-TEX STANDARD 100 est affichée en tête de catégorie sur Amazon.fr — les acheteurs français la reconnaissent et lui font confiance. Son absence réduit la conversion. Elle est moins spécifique à l'UV que UV Standard 801 mais plus connue du grand public français.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "risk_pattern",
+      "content": "Les réclamations 'protection UV disparaît au lavage' sont fréquentes dans les avis français. Ne pas mentionner la durabilité après lavage est un risque de mauvaise note. Indiquer explicitement 'protection maintenue après X lavages' est un argument de vente différenciant.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "risk_pattern",
+      "content": "Les tailles asiatiques sont systématiquement trop petites pour le marché français — 'tailles trop petites' est la plainte la plus fréquente. Sans tableau des tailles en cm et recommandation de prendre une taille au-dessus, le taux de retour est élevé et les avis négatifs s'accumulent.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "positioning",
+      "content": "Le terme 'anti-UV' est plus recherché que 'UPF' en France — utiliser 'cardigan anti-UV femme' plutôt que 'cardigan UPF 50 femme' dans le titre améliore le référencement. 'Protection solaire' est le terme grand public. 'Indice de protection UV' apparaît dans les descriptions techniques.",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "risk_pattern",
+      "content": "Le droit de la consommation français (Code de la consommation) exige que les allégations UV soient substantiées. Les réclamations UPF 50+ sans documentation de test peuvent être contestées. La réglementation textile UE impose la composition complète des fibres en français sur toutes les fiches produit.",
+      "confidence": "high",
+      "evidence_source": "seed_platform_rules"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "La sensibilisation au cancer de la peau monte en France (+320% de cas en 15 ans selon ELLE 2025) et les dermatologues recommandent publiquement les vêtements UV. Mentionner 'recommandé par les dermatologues' ou référencer cette tendance médicale dans le contenu augmente la crédibilité.",
+      "confidence": "medium",
+      "evidence_source": "seed_market_research"
+    }
+  ]
+}

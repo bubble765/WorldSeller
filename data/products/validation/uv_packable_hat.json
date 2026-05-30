@@ -1,0 +1,22 @@
+{
+  "title": "Packable UV Hat with Adjustable Fit and Detachable Chin Strap",
+  "description": "A women's UV hat based on Wpc.'s UV hat feature page. The source describes over 99.99% UV cut and blackout performance, detachable chin strap, adjustable head circumference, breathable crown construction, packable storage, and a natural-material-look fabric.",
+  "materials": ["Natural-look woven synthetic fabric", "UV-blocking lining"],
+  "certifications": ["UV Cut 99.99%+", "Blackout 99.99%+"],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Wide-brim packable women's UV hat in beige or black, detachable chin strap, breathable top panel, outdoor walking and travel styling",
+  "price_usd": 29.9,
+  "cluster": "uv_commute_apparel_accessories",
+  "product_family": "headwear",
+  "function_tags": ["uv_protection", "packable", "size_sensitive"],
+  "use_case_tags": ["commute", "travel", "outdoor_walk"],
+  "source_urls": [
+    "https://www.wpc-store.com/feature/uvhat/"
+  ],
+  "validation_notes": {
+    "why_in_set": "与日傘同属防晒配件，但穿戴方式与场景不同，可验证 accessory 类记忆是否稳定又不过度混用",
+    "expected_overlap": ["summer UV mitigation", "portable protection", "commute and outdoor use"],
+    "expected_difference": ["帽类应出现佩戴舒适、贴合与 outdoor practical use，而不是直接复制 umbrella 表述"]
+  }
+}

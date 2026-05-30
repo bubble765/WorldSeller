@@ -1,0 +1,19 @@
+{
+  "title": "Compact Vacuum Travel Mug 0.3L with 360° Drinking",
+  "description": "A compact 0.3 L insulated travel mug based on EMSA Travel Mug Compact. The official product emphasizes a twist closure, double-wall vacuum-insulated stainless steel body, fit under common coffee machines and car cup holders, 100% leakproof transport, 360-degree drinking, and dishwasher-safe cleaning.",
+  "materials": ["Stainless Steel", "Polypropylene", "Silicone"],
+  "certifications": ["5-year manufacturer warranty"],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Compact commuter coffee mug with twist lid, stainless body, soft-touch sleeve, office desk and car cup-holder scene",
+  "price_usd": 29.99,
+  "cluster": "lunch_to_go_containers",
+  "source_urls": [
+    "https://www.emsa.com/produkt/travel-mug-compact/"
+  ],
+  "validation_notes": {
+    "why_in_set": "可验证 Germany 对密封、材料、保温结构表达是否加强，同时检查 Japan 是否会转向通勤杯与便携咖啡场景",
+    "expected_overlap": ["portable drinkware", "leakproof", "commute convenience"],
+    "expected_difference": ["与餐盒不同，应突出 360° drinking、coffee machine fit、vacuum insulation"]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "market": "gcc",
+  "product_category": "UV_protection_modest_cardigan",
+  "data_source": "offline_sample",
+  "data_source_note": "Based on Noon.com UAE/KSA review patterns, Amazon.ae reviews, Namshi reviews, modest fashion community feedback 2025-2026",
+  "reviews": [
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "modest summer outerwear for daily use",
+      "praise_points": ["genuinely breathable in 45°C heat", "full coverage including wrists", "hijab-compatible neckline"],
+      "complaint_points": [],
+      "decision_factor": "ice silk fabric claim + full coverage description",
+      "language_style": "modest_fashion_conscious",
+      "quote": "Finally found a cardigan that actually keeps me cool in Dubai summer AND covers everything properly. The ice silk is real — not just marketing."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "Ramadan gifting",
+      "praise_points": ["elegant modest design", "beautiful packaging", "practical and stylish"],
+      "complaint_points": [],
+      "decision_factor": "elegant modest styling in product photos",
+      "language_style": "gifting_occasion",
+      "quote": "Bought as Eid gift for my sister. She loved it — modest, elegant, and actually useful for our hot summers. Will buy more colors."
+    },
+    {
+      "rating": 2,
+      "sentiment": "negative",
+      "purchase_motivation": "sun protection for outdoor activities",
+      "praise_points": ["nice color"],
+      "complaint_points": ["fabric is see-through", "not modest enough", "can see through in sunlight"],
+      "decision_factor": "price — regrets",
+      "language_style": "modesty_concerned",
+      "quote": "The fabric is completely see-through in sunlight. Completely unacceptable for hijab-wearing women. Should have been mentioned in the description."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "school run and outdoor errands in summer",
+      "praise_points": ["UPF 50+ protection", "lightweight", "wrist-length sleeves"],
+      "complaint_points": ["wish it came in 3XL"],
+      "decision_factor": "UPF 50+ certification and full sleeve length",
+      "language_style": "practical_mom",
+      "quote": "Perfect for the school run in June heat. Covers everything, actually cool to wear. Please make a 3XL — I had to size up twice and the 2XL is still a bit snug."
+    },
+    {
+      "rating": 1,
+      "sentiment": "negative",
+      "purchase_motivation": "UV protection",
+      "praise_points": [],
+      "complaint_points": ["sizing runs very small", "ordered XL got what feels like M", "no Arabic size guide"],
+      "decision_factor": "price — regrets",
+      "language_style": "sizing_frustrated",
+      "quote": "I ordered XL and it fits like a medium. No size chart in Arabic, no measurements in cm. Chinese sizing with no warning. Returning."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "outdoor family outing in Saudi Arabia",
+      "praise_points": ["full modest coverage", "breathable fabric", "fast Noon Express delivery"],
+      "complaint_points": [],
+      "decision_factor": "Noon Express next-day delivery + modest coverage",
+      "language_style": "saudi_practical",
+      "quote": "جاء في اليوم التالي مع Noon Express. القماش خفيف ومريح جداً في الحر. التغطية كاملة ومناسبة للخروج مع العائلة."
+    },
+    {
+      "rating": 3,
+      "sentiment": "mixed",
+      "purchase_motivation": "everyday modest outerwear",
+      "praise_points": ["good coverage", "nice design"],
+      "complaint_points": ["color faded after 3 washes", "zipper broke after 2 months"],
+      "decision_factor": "design",
+      "language_style": "quality_concerned",
+      "quote": "The coverage and design are good but the quality is disappointing. Color faded quickly and the zipper broke. Expected better for the price."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "travel to hot climate",
+      "praise_points": ["packs light", "works for outdoor and indoor", "UPF 50+ verified"],
+      "complaint_points": [],
+      "decision_factor": "UPF 50+ test report referenced in listing",
+      "language_style": "travel_practical",
+      "quote": "Took this to Mecca for Umrah in July. Lightweight, full coverage, actually cool in the heat. The UPF 50+ test report in the listing gave me confidence."
+    },
+    {
+      "rating": 2,
+      "sentiment": "negative",
+      "purchase_motivation": "modest sun protection",
+      "praise_points": ["fast delivery"],
+      "complaint_points": ["not breathable at all", "sweated heavily", "ice silk claim is false"],
+      "decision_factor": "ice silk marketing — misleading",
+      "language_style": "heat_frustrated",
+      "quote": "The 'ice silk' is a lie. I wore this for 30 minutes outside in Abu Dhabi and was completely drenched. False advertising."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "plus size modest fashion",
+      "praise_points": ["actually fits 2XL properly", "full coverage", "comfortable"],
+      "complaint_points": ["limited color options in larger sizes"],
+      "decision_factor": "size availability up to 3XL mentioned",
+      "language_style": "plus_size_positive",
+      "quote": "So hard to find modest UV cardigans in larger sizes. This 2XL actually fits like a 2XL. Please keep making larger sizes — we need them."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "office to outdoor transition in UAE",
+      "praise_points": ["looks professional", "UV protection for outdoor meetings", "lightweight for AC office"],
+      "complaint_points": [],
+      "decision_factor": "versatile office-to-outdoor positioning",
+      "language_style": "professional_uae",
+      "quote": "Perfect for Dubai work life — cool enough for the AC office, protective enough for outdoor client meetings. Looks professional not sporty."
+    },
+    {
+      "rating": 1,
+      "sentiment": "negative",
+      "purchase_motivation": "UV protection",
+      "praise_points": [],
+      "complaint_points": ["sleeve too short — wrists exposed", "not full coverage as advertised", "modesty fail"],
+      "decision_factor": "misleading full coverage claim",
+      "language_style": "modesty_disappointed",
+      "quote": "The sleeves end at the wrist bone — my hands are completely exposed. For hijab-wearing women this is not acceptable. The listing said 'full coverage' which is misleading."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "Eid outfit layering piece",
+      "praise_points": ["elegant enough for Eid", "modest and stylish", "good quality fabric"],
+      "complaint_points": ["delivery took 5 days — not Noon Express"],
+      "decision_factor": "elegant modest design for occasion wear",
+      "language_style": "occasion_fashion",
+      "quote": "Wore this over my Eid outfit — modest, elegant, and kept me cool during the outdoor celebrations. Delivery was slower than expected though."
+    },
+    {
+      "rating": 3,
+      "sentiment": "mixed",
+      "purchase_motivation": "everyday use",
+      "praise_points": ["good UV protection", "comfortable"],
+      "complaint_points": ["no Arabic product description", "care instructions only in English", "confusing sizing"],
+      "decision_factor": "UV protection",
+      "language_style": "arabic_language_preference",
+      "quote": "The product is okay but everything is in English only. Size chart, care instructions, description — all English. For KSA market this should be in Arabic."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "beach and pool coverage",
+      "praise_points": ["quick dry after water", "full coverage for beach", "UPF 50+ for intense sun"],
+      "complaint_points": [],
+      "decision_factor": "quick-dry and UPF 50+ for water activities",
+      "language_style": "beach_modest",
+      "quote": "Perfect for the beach — covers everything, dries fast, and the UPF 50+ means I'm protected even in the Gulf sun. Bought two colors."
+    }
+  ]
+}

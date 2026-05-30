@@ -1,0 +1,99 @@
+{
+  "market": "france",
+  "data_period": "2024-Q4 to 2025-Q2",
+  "data_source": "offline_sample",
+  "data_source_note": "Based on Amazon.fr bestseller data, ELLE France June 2025, Ker Sun reviews, Zalando France category data",
+  "trends": [
+    {
+      "keyword": "cardigan anti-UV femme",
+      "keyword_en": "UV protection cardigan women",
+      "search_volume_trend": "rising",
+      "growth_rate": "38% YoY",
+      "purchase_intent_signals": ["acheter", "meilleur", "avis", "tendance"],
+      "content_creation_volume": "rising",
+      "related_hashtags": ["#antiUV", "#protectionsolaire", "#cardiganfemme", "#été"],
+      "seasonal_peak": ["Mai", "Juin", "Juillet", "Août"],
+      "category_relevance": ["protection_solaire", "mode_femme", "été"],
+      "platform_strength": {"amazon_fr": "high", "zalando_fr": "medium"},
+      "notes": "ELLE France juin 2025 a consacré un article aux vêtements anti-UV — signal d'entrée dans le mainstream"
+    },
+    {
+      "keyword": "vêtement protection solaire léger femme",
+      "keyword_en": "lightweight sun protection clothing women",
+      "search_volume_trend": "rising",
+      "growth_rate": "44% YoY",
+      "purchase_intent_signals": ["léger", "respirant", "acheter", "été"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#protectionsolaire", "#légèreté", "#été", "#mode"],
+      "seasonal_peak": ["Avril", "Mai", "Juin", "Juillet"],
+      "category_relevance": ["protection_solaire", "mode_été", "confort"],
+      "platform_strength": {"amazon_fr": "high", "zalando_fr": "high"},
+      "notes": "La légèreté est la première objection à lever — les produits qui l'adressent dans le titre convertissent mieux"
+    },
+    {
+      "keyword": "cardigan UPF 50 femme tendance",
+      "keyword_en": "trendy UPF 50 cardigan women",
+      "search_volume_trend": "rising",
+      "growth_rate": "29% YoY",
+      "purchase_intent_signals": ["tendance", "chic", "acheter", "2025"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#UPF50", "#cardiganfemme", "#tendance", "#été2025"],
+      "seasonal_peak": ["Mars", "Avril", "Mai", "Juin"],
+      "category_relevance": ["protection_solaire", "mode_femme", "tendance"],
+      "platform_strength": {"amazon_fr": "medium", "zalando_fr": "high"},
+      "notes": "Le positionnement mode + protection est le white space — Ker Sun est trop technique, Amazon Essentials trop basique"
+    },
+    {
+      "keyword": "protection UV sans sacrifier le style",
+      "keyword_en": "UV protection without sacrificing style",
+      "search_volume_trend": "rising",
+      "growth_rate": "61% YoY",
+      "purchase_intent_signals": ["style", "élégant", "protection", "acheter"],
+      "content_creation_volume": "high",
+      "related_hashtags": ["#stylefrançais", "#protectionsolaire", "#mode", "#été"],
+      "seasonal_peak": ["Mai", "Juin", "Juillet"],
+      "category_relevance": ["mode_femme", "protection_solaire", "lifestyle"],
+      "platform_strength": {"amazon_fr": "medium", "zalando_fr": "very_high"},
+      "notes": "Phrase-clé de positionnement — reflète exactement la tension que les consommatrices françaises veulent résoudre"
+    },
+    {
+      "keyword": "cardigan été respirant OEKO-TEX",
+      "keyword_en": "breathable summer cardigan OEKO-TEX",
+      "search_volume_trend": "stable_rising",
+      "growth_rate": "22% YoY",
+      "purchase_intent_signals": ["respirant", "certifié", "qualité", "acheter"],
+      "content_creation_volume": "low",
+      "related_hashtags": ["#OEKOTEX", "#modedurable", "#qualité"],
+      "seasonal_peak": ["Mars", "Avril", "Mai"],
+      "category_relevance": ["mode_durable", "qualité", "protection_solaire"],
+      "platform_strength": {"amazon_fr": "medium", "zalando_fr": "medium"},
+      "notes": "OEKO-TEX est affiché en tête de catégorie sur Amazon.fr — signal de confiance reconnu"
+    },
+    {
+      "keyword": "vêtement anti-UV cancer peau dermatologue",
+      "keyword_en": "UV clothing skin cancer dermatologist",
+      "search_volume_trend": "rising",
+      "growth_rate": "53% YoY",
+      "purchase_intent_signals": ["dermatologue", "recommandé", "protection", "cancer"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#cancerpeau", "#dermatologue", "#protectionsolaire"],
+      "seasonal_peak": ["Avril", "Mai", "Juin"],
+      "category_relevance": ["santé", "protection_solaire", "prévention"],
+      "platform_strength": {"amazon_fr": "medium", "zalando_fr": "low"},
+      "notes": "+320% de cas de cancer de la peau en 15 ans (ELLE France 2025) — la sensibilisation médicale monte"
+    },
+    {
+      "keyword": "gilet anti-UV vacances Côte d'Azur",
+      "keyword_en": "UV vest Côte d'Azur vacation",
+      "search_volume_trend": "seasonal_spike",
+      "growth_rate": "35% YoY",
+      "purchase_intent_signals": ["vacances", "plage", "acheter", "été"],
+      "content_creation_volume": "medium",
+      "related_hashtags": ["#cotedazur", "#vacances", "#été", "#protectionsolaire"],
+      "seasonal_peak": ["Juin", "Juillet", "Août"],
+      "category_relevance": ["tourisme", "mode_plage", "protection_solaire"],
+      "platform_strength": {"amazon_fr": "low", "zalando_fr": "medium"},
+      "notes": "Provence, Côte d'Azur, Corse — saison plus longue que le nord de la France"
+    }
+  ]
+}

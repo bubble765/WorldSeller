@@ -1,0 +1,23 @@
+{
+  "title": "Women's AIRism Mesh UV Protection Full-Zip Hoodie",
+  "description": "A lightweight women's UV hoodie for commuting, walking, and travel. Based on UNIQLO's AIRism mesh UV-protection hoodie line: soft smooth fabric, full-zip front, breathable mesh construction, and easy layering for warm weather.",
+  "materials": ["Polyester blend", "AIRism mesh fabric"],
+  "certifications": ["UV Protection"],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Women's lightweight zip hoodie with hood, breathable mesh texture, front zip, minimal sporty silhouette, summer commute styling",
+  "price_usd": 39.9,
+  "cluster": "uv_commute_apparel_accessories",
+  "product_family": "outerwear",
+  "function_tags": ["uv_protection", "cool_touch", "quick_dry"],
+  "use_case_tags": ["commute", "travel", "dailywear"],
+  "source_urls": [
+    "https://www.uniqlo.com/us/en/products/E456261-000/02",
+    "https://www.uniqlo.com/th/sustainability/planet/special/recyclepolyester/pdf/polyester_list_230301.pdf"
+  ],
+  "validation_notes": {
+    "why_in_set": "与现有防晒开衫高度相近，可验证同国 apparel memory 的复用与区分",
+    "expected_overlap": ["UV protection", "lightweight commute layering", "summer heat mitigation"],
+    "expected_difference": ["mesh hoodie 比 cardigan 更运动、更轻量，帽子与拉链结构会改变内容策略与风险点"]
+  }
+}

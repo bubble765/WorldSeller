@@ -1,0 +1,78 @@
+{
+  "product_id": "demo_sun_cardigan_001",
+  "title": "Women's UPF 50+ Sun Protection Cardigan — Lightweight Cooling UV Jacket",
+  "title_zh": "女士防晒开衫 UPF50+ 轻薄冷感防紫外线外套",
+  "category": "apparel",
+  "subcategory": "women_outerwear_cardigan",
+  "brand": "WorldSeller Demo",
+  "description": "A lightweight, breathable women's cardigan designed for full UV protection. Features UPF 50+ certified fabric that blocks 98% of UV radiation, contact-cooling ice silk material, and a modest full-coverage silhouette suitable for commuting, outdoor activities, and travel across multiple climates.",
+  "materials": ["92% Polyamide", "8% Elastane"],
+  "fabric_technology": ["Ice Silk (接触冷感)", "UPF 50+ certified", "Moisture-wicking", "Quick-dry"],
+  "certifications": ["UPF 50+ (AATCC 183 tested)", "OEKO-TEX STANDARD 100"],
+  "specifications": {
+    "weight_gsm": 120,
+    "upf_rating": "50+",
+    "uv_block_percentage": 98,
+    "sleeve_length": "full_length_with_thumb_holes",
+    "length": "hip_covering",
+    "closure": "open_front",
+    "pockets": 2,
+    "packable": true,
+    "machine_washable": true,
+    "wash_durability_cycles": 40
+  },
+  "sizes_available": ["XS", "S", "M", "L", "XL", "2XL", "3XL"],
+  "colors_available": ["White", "Black", "Beige", "Navy", "Sage Green", "Dusty Rose"],
+  "target_markets": ["US", "Japan", "France", "Germany", "GCC"],
+  "platform_targets": ["Amazon.com", "Amazon Japan", "Amazon.fr", "Amazon.de", "Noon UAE"],
+  "images": {
+    "main": "white_background_front_view",
+    "lifestyle": ["beach_outdoor", "commute_city", "hiking_trail", "office_casual"],
+    "detail": ["fabric_closeup", "thumb_hole_detail", "pocket_detail", "size_chart"],
+    "infographic": ["upf_technology_explanation", "certification_logos", "wash_durability"]
+  },
+  "selling_points_raw": [
+    "UPF 50+ blocks 98% of UV radiation — certified by AATCC 183 testing",
+    "Ice silk contact-cooling fabric — instant cool-to-touch sensation",
+    "Lightweight 120gsm — barely feel it while wearing",
+    "Full arm coverage with thumb holes for complete wrist protection",
+    "Hip-covering length for modest, flattering silhouette",
+    "2 side pockets — practical for outdoor and commute use",
+    "Packable — folds flat into its own pocket",
+    "Machine washable — UV protection maintained after 40 wash cycles",
+    "OEKO-TEX STANDARD 100 certified — free from harmful substances",
+    "Available in sizes XS-3XL for inclusive fit"
+  ],
+  "non_editable_facts": [
+    "92% Polyamide, 8% Elastane composition",
+    "UPF 50+ rating (AATCC 183 tested, blocks 98% UV)",
+    "OEKO-TEX STANDARD 100 certified",
+    "120gsm fabric weight",
+    "Machine washable, UV protection maintained after 40 cycles"
+  ],
+  "modifiable_assets": {
+    "listing_title": true,
+    "listing_bullets": true,
+    "product_images": true,
+    "ad_keywords": true,
+    "short_video_script": true,
+    "pricing": true,
+    "packaging_language": true
+  },
+  "risk_sensitive_declarations": {
+    "uv_protection_claim": "UPF 50+ blocks 98% UV — must cite AATCC 183 test; cannot claim 100%",
+    "cooling_claim": "Contact-cooling ice silk — functional claim, not medical",
+    "no_medical_claims": true,
+    "no_sunscreen_equivalence_claim": true
+  },
+  "demo_notes": {
+    "why_this_product": "Maximum cross-country differentiation: UV awareness varies dramatically (medical in US, beauty in Japan, fashion in France, certification in Germany, modesty in GCC). Same product, five completely different positioning strategies.",
+    "key_differentiators_by_market": {
+      "US": "UPF 50+ health protection + outdoor lifestyle + pockets",
+      "Japan": "着る日焼け止め + 接触冷感 + 通勤対応 + 体型カバー",
+      "France": "Protection sans sacrifier le style + léger + OEKO-TEX",
+      "Germany": "UV Standard 801 / OEKO-TEX + exact material specs + wash durability",
+      "GCC": "Full coverage modest outerwear + ice silk breathability + hijab-compatible"
+    }
+  }
+}

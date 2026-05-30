@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WorldSeller 路演稿</title>
+    <style>
+      :root {
+        --bg: #f5f1e8;
+        --ink: #122230;
+        --muted: #586574;
+        --panel: #fffdf8;
+        --line: #d8cdbd;
+        --accent: #c96b2c;
+        --accent-dark: #8a4517;
+        --accent-soft: #f3ddc9;
+        --deep: #1f3a4d;
+        --ok: #285943;
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Noto Serif SC", "Songti SC", "STSong", serif;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at top right, rgba(201,107,44,0.12), transparent 28%),
+          linear-gradient(180deg, #f8f3ea 0%, #f3ecdf 100%);
+      }
+
+      .deck {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 28px 24px 72px;
+      }
+
+      .slide {
+        min-height: 92vh;
+        padding: 44px;
+        margin: 0 0 28px;
+        background: rgba(255, 253, 248, 0.94);
+        border: 1px solid rgba(216, 205, 189, 0.9);
+        border-radius: 28px;
+        box-shadow: 0 20px 50px rgba(31, 58, 77, 0.08);
+        position: relative;
+        overflow: hidden;
+        page-break-after: always;
+      }
+
+      .slide::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(135deg, rgba(201, 107, 44, 0.10), transparent 32%),
+          linear-gradient(180deg, transparent 70%, rgba(31, 58, 77, 0.03));
+        pointer-events: none;
+      }
+
+      .kicker {
+        display: inline-block;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        color: var(--accent-dark);
+        font-size: 14px;
+        letter-spacing: 0.08em;
+      }
+
+      h1, h2, h3, p { position: relative; z-index: 1; }
+      h1 {
+        font-size: 62px;
+        line-height: 1.05;
+        margin: 18px 0 18px;
+      }
+      h2 {
+        font-size: 40px;
+        line-height: 1.15;
+        margin: 18px 0 22px;
+      }
+      h3 {
+        font-size: 22px;
+        margin: 0 0 10px;
+      }
+      p {
+        font-size: 20px;
+        line-height: 1.75;
+        margin: 0 0 14px;
+      }
+      .muted { color: var(--muted); }
+      .hero-grid,
+      .grid-2,
+      .grid-3,
+      .agent-grid,
+      .metric-row {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        gap: 18px;
+      }
+      .hero-grid { grid-template-columns: 1.2fr 0.8fr; align-items: end; margin-top: 28px; }
+      .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .agent-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      .metric-row { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 28px; }
+
+      .card, .metric, .timeline-step {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 20px 22px;
+      }
+      .metric {
+        padding: 18px 20px;
+        background: linear-gradient(180deg, rgba(201,107,44,0.08), rgba(255,255,255,0.96));
+      }
+      .metric strong {
+        display: block;
+        font-size: 30px;
+        margin-bottom: 8px;
+        color: var(--deep);
+      }
+      .hero-aside {
+        padding: 26px;
+        border-radius: 24px;
+        background: linear-gradient(180deg, rgba(31,58,77,0.96), rgba(19,35,48,0.93));
+        color: #fefbf5;
+      }
+      .hero-aside p { color: rgba(254, 251, 245, 0.86); }
+      .hero-aside .score {
+        display: inline-block;
+        margin-top: 12px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(255,255,255,0.1);
+        font-size: 15px;
+      }
+
+      .big-statement {
+        font-size: 34px;
+        line-height: 1.4;
+        max-width: 960px;
+      }
+
+      .timeline {
+        position: relative;
+        z-index: 1;
+        margin-top: 22px;
+        display: grid;
+        gap: 14px;
+      }
+
+      .timeline-step {
+        display: grid;
+        grid-template-columns: 72px 1fr;
+        align-items: start;
+        gap: 16px;
+      }
+
+      .step-no {
+        width: 54px;
+        height: 54px;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        background: var(--accent-soft);
+        color: var(--accent-dark);
+        font-size: 20px;
+        font-weight: 700;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 22px;
+        position: relative;
+        z-index: 1;
+      }
+      li {
+        font-size: 19px;
+        line-height: 1.7;
+        margin-bottom: 8px;
+      }
+
+      .agent-card {
+        background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(243,236,223,0.82));
+      }
+
+      .compare {
+        width: 100%;
+        border-collapse: collapse;
+        position: relative;
+        z-index: 1;
+        margin-top: 18px;
+        font-size: 18px;
+      }
+      .compare th,
+      .compare td {
+        border: 1px solid var(--line);
+        padding: 14px 16px;
+        vertical-align: top;
+        text-align: left;
+      }
+      .compare th {
+        background: rgba(31,58,77,0.08);
+      }
+
+      .footer-note {
+        position: absolute;
+        right: 32px;
+        bottom: 24px;
+        font-size: 14px;
+        color: #7a7a7a;
+      }
+
+      .accent {
+        color: var(--accent-dark);
+      }
+
+      @media print {
+        body { background: #fff; }
+        .deck { max-width: none; padding: 0; }
+        .slide {
+          min-height: auto;
+          height: 277mm;
+          margin: 0;
+          border-radius: 0;
+          box-shadow: none;
+          border: none;
+          page-break-after: always;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="deck">
+      <section class="slide">
+        <span class="kicker">腾讯智能体比赛 · 路演稿</span>
+        <h1>WorldSeller<br />全球智能，本地洞察</h1>
+        <p class="big-statement">把一个商品交给五个国家智能体与一个全球运营总监，让系统产出更像真实跨境运营团队的上市建议，而不是一段泛化文案。</p>
+        <div class="hero-grid">
+          <div>
+            <div class="metric-row">
+              <article class="metric">
+                <strong>5 国</strong>
+                <span>并行国家专家</span>
+              </article>
+              <article class="metric">
+                <strong>3 层</strong>
+                <span>Agent 协作架构</span>
+              </article>
+              <article class="metric">
+                <strong>稳定</strong>
+                <span>记忆命中</span>
+              </article>
+              <article class="metric">
+                <strong>闭环</strong>
+                <span>分析后自动沉淀经验</span>
+              </article>
+            </div>
+          </div>
+          <aside class="hero-aside">
+            <h3>一句话定位</h3>
+            <p>WorldSeller 是面向跨境卖家的多国家本地化增长智能体系统。它把商品理解、多国运营、本地风险审查和长期记忆沉淀组织成一个可演示、可扩展、可持续进化的工作流。</p>
+            <div class="score">关键词：多智能体 / 本地化 / 长期记忆 / 可解释</div>
+          </aside>
+        </div>
+        <div class="footer-note">01</div>
+      </section>
+
+      <section class="slide">
+        <span class="kicker">问题定义</span>
+        <h2>跨境卖家最缺的，不是翻译，而是本地判断</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>国家差异大</h3>
+            <p class="muted">同一个商品，在美国、日本、德国、法国和海湾地区，购买理由、审美偏好、风险边界和表达方式完全不同。</p>
+          </article>
+          <article class="card">
+            <h3>团队成本高</h3>
+            <p class="muted">中小卖家不可能同时配置多个国家的本地运营团队，只能靠经验、翻译和试错来决定市场策略。</p>
+          </article>
+          <article class="card">
+            <h3>通用 AI 不会积累</h3>
+            <p class="muted">普通大模型能生成文案，但不会记住前一次分析，不会形成越来越像国家专家的长期经验。</p>
+          </article>
+        </div>
+        <p style="margin-top: 26px;"><span class="accent">我们的判断：</span>跨境卖家真正需要的，是一套能够模拟多国本地团队协作、并且会越用越懂市场的智能体系统。</p>
+        <div class="footer-note">02</div>
+      </section>
+
+      <section class="slide">
+        <span class="kicker">解决方案</span>
+        <h2>WorldSeller 不是一个聊天机器人，而是一支会协作的全球运营团队</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>商品理解 Agent</h3>
+            <p class="muted">先把用户输入统一成结构化商品画像，明确能说什么、不能编造什么、哪些功能与风险需要约束。</p>
+          </article>
+          <article class="card">
+            <h3>国家专家 Agent</h3>
+            <p class="muted">美国、日本、德国、法国、海湾地区五位专家分别带着本国 profile、历史记忆、趋势线索和风险规则做并行分析。</p>
+          </article>
+          <article class="card">
+            <h3>全球运营总监 Agent</h3>
+            <p class="muted">负责追问、辩论、资源取舍和优先级排序，输出更接近真实运营决策的最终建议。</p>
+          </article>
+          <article class="card">
+            <h3>长期记忆系统</h3>
+            <p class="muted">每次分析结束后，系统会把可迁移经验写入长期记忆，让下一次同类商品分析不再从零开始。</p>
+          </article>
+        </div>
+        <div class="footer-note">03</div>
+      </section>
+
+      <section class="slide">
+        <span class="kicker">工作流</span>
+        <h2>一轮分析如何完成</h2>
+        <div class="timeline">
+          <article class="timeline-step">
+            <div class="step-no">1</div>
+            <div>
+              <h3>提交商品</h3>
+              <p class="muted">输入标题、描述、材质、认证、价格、平台、目标市场、图片描述和商品图片。</p>
+            </div>
+          </article>
+          <article class="timeline-step">
+            <div class="step-no">2</div>
+            <div>
+              <h3>商品结构化理解</h3>
+              <p class="muted">系统抽取品类、产品家族、功能标签、使用场景、可修改资产和风险敏感声明，形成 `ProductProfile`。</p>
+            </div>
+          </article>
+          <article class="timeline-step">
+            <div class="step-no">3</div>
+            <div>
+              <h3>五国专家并行分析</h3>
+              <p class="muted">每个国家专家读取本国 profile、知识库、历史记忆、竞品评论、趋势数据和可选实时 research。</p>
+            </div>
+          </article>
+          <article class="timeline-step">
+            <div class="step-no">4</div>
+            <div>
+              <h3>总监辩论与排序</h3>
+              <p class="muted">全球运营总监组织 1-2 轮辩论，让国家方案围绕 ROI、风险和资源配置进一步收敛。</p>
+            </div>
+          </article>
+          <article class="timeline-step">
+            <div class="step-no">5</div>
+            <div>
+              <h3>生成结果并回写记忆</h3>
+              <p class="muted">输出国家优先级、主打方向、风险清单与执行建议，同时异步抽取本轮可复用经验写回记忆库。</p>
+            </div>
+          </article>
+        </div>
+        <div class="footer-note">04</div>
+      </section>
+
+      <section class="slide">
+        <span class="kicker">国家智能体</span>
+        <h2>五国专家不是换语言，而是换判断标准</h2>
+        <div class="agent-grid">
+          <article class="card agent-card">
+            <h3>美国</h3>
+            <p class="muted">关注增长效率、利益点表达和竞争位势，适合快速测试广告与 Listing 策略。</p>
+          </article>
+          <article class="card agent-card">
+            <h3>日本</h3>
+            <p class="muted">强调细节可信度、轻量感与生活化体验，更在意是否克制、周到、适合长期使用。</p>
+          </article>
+          <article class="card agent-card">
+            <h3>德国</h3>
+            <p class="muted">偏好规格完整、逻辑严谨和可验证表达，对模糊卖点和不实性能更敏感。</p>
+          </article>
+          <article class="card agent-card">
+            <h3>法国</h3>
+            <p class="muted">兼顾风格表达和品牌气质，希望文案既能卖货，也要自然、有品位、不廉价。</p>
+          </article>
+          <article class="card agent-card">
+            <h3>海湾地区</h3>
+            <p class="muted">高度关注高温、防晒、遮蔽、礼仪边界与文化敏感性，强调体面和场景适配。</p>
+          </article>
+        </div>
+        <div class="footer-note">05</div>
+      </section>
+
+      <section class="slide">
+        <span class="kicker">记忆机制</span>
+        <h2>真正的差异化：国家专家会记住经验，并在下一次调用它</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>记忆的四层结构</h3>
+            <ul>
+              <li><strong>Summary：</strong>国家长期模式与风险摘要</li>
+              <li><strong>Procedural：</strong>分析顺序、检查清单、高风险触发器</li>
+              <li><strong>Pattern：</strong>跨商品反复成立的长期规律</li>
+              <li><strong>Episodic：</strong>单次商品分析中可复用的经验片段</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>为什么重要</h3>
+            <ul>
+              <li>系统不再每次从零开始猜测国家偏好</li>
+              <li>越分析，国家经验库越厚</li>
+              <li>后续商品能命中前面已验证的经验</li>
+              <li>长期看更接近“会成长的国家顾问”</li>
+            </ul>
+          </article>
+        </div>
+        <p style="margin-top: 24px;" class="muted">这也是 WorldSeller 与“多轮 prompt 工具”最根本的区别：我们积累的是国家经验资产，而不是一次性对话记录。</p>
+        <div class="footer-note">06</div>
+      </section>
+
+      <section class="slide">
+        <span class="kicker">技术实现</span>
+        <h2>为什么这个系统可运行、可展示、可扩展</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>LangGraph 编排</h3>
+            <p class="muted">天然支持多国家 fan-out/fan-in、条件边、checkpoint 和长任务恢复。</p>
+          </article>
+          <article class="card">
+            <h3>FastAPI + Next.js</h3>
+            <p class="muted">后端负责运行和产物服务，前端负责品牌化展示、进度跟踪和推荐依据解释。</p>
+          </article>
+          <article class="card">
+            <h3>SQLite + ChromaDB</h3>
+            <p class="muted">一层做状态与记忆持久化，一层做知识与记忆的召回基础设施。</p>
+          </article>
+          <article class="card">
+            <h3>可解释 artifacts</h3>
+            <p class="muted">系统保存 `report`、`debate_details`、`memory_contexts`、`web_research` 等中间产物。</p>
+          </article>
+          <article class="card">
+            <h3>稳定性设计</h3>
+            <p class="muted">支持失败降级方案、异步 memory jobs 和事件记录，不因单市场异常让整次分析报废。</p>
+          </article>
+          <article class="card">
+            <h3>可扩展 skill 边界</h3>
+            <p class="muted">趋势、竞品、风险、内容和记忆各自是独立 skill，便于替换 prompt、做评估和上线更多数据源。</p>
+          </article>
+        </div>
+        <div class="footer-note">07</div>
+      </section>
+
+      <section class="slide">
+        <span class="kicker">验证结果</span>
+        <h2>我们已经看到：记忆不是“存下来”，而是“开始影响输出”</h2>
+        <div class="metric-row">
+          <article class="metric">
+            <strong>100%</strong>
+            <span>memory context hit rate</span>
+          </article>
+          <article class="metric">
+            <strong>5.00 → 7.00</strong>
+            <span>outerwear specificity 提升</span>
+          </article>
+          <article class="metric">
+            <strong>14+</strong>
+            <span>memory-on 平均 analysis count</span>
+          </article>
+          <article class="metric">
+            <strong>V1</strong>
+            <span>闭环已验证，仍持续优化</span>
+          </article>
+        </div>
+        <table class="compare">
+          <thead>
+            <tr>
+              <th>结论</th>
+              <th>含义</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>记忆命中率稳定</td>
+              <td>说明“存储 - 检索 - 注入国家分析”的链路已经打通，后续商品可以稳定调用历史经验。</td>
+            </tr>
+            <tr>
+              <td>部分验证集具体性提升</td>
+              <td>在 `uv_outerwear_layers` 验证中，memory-on 的 specificity signal count 从 5.00 提升到 7.00。</td>
+            </tr>
+            <tr>
+              <td>收益并非全部均匀</td>
+              <td>在更异质的 close-to-skin / accessory 集合上，提升呈混合状态，说明系统仍在优化记忆匹配边界。</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="footer-note">08</div>
+      </section>
+
+      <section class="slide">
+        <span class="kicker">应用价值</span>
+        <h2>谁会用它，它为谁创造价值</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>中小跨境卖家</h3>
+            <p class="muted">用一个人的成本获得多个国家的本地运营视角，减少盲测和踩雷。</p>
+          </article>
+          <article class="card">
+            <h3>品牌出海团队</h3>
+            <p class="muted">在进入新市场前先做卖点重构、风险审查和优先级排序。</p>
+          </article>
+          <article class="card">
+            <h3>跨境代运营公司</h3>
+            <p class="muted">把 AI 变成内部多国策略助理，加快起盘速度，提高团队标准化程度。</p>
+          </article>
+        </div>
+        <p style="margin-top: 24px;">WorldSeller 的商业潜力，不在于替代所有运营，而在于把最贵、最稀缺的“多国本地判断能力”产品化、流程化、可积累化。</p>
+        <div class="footer-note">09</div>
+      </section>
+
+      <section class="slide">
+        <span class="kicker">结尾</span>
+        <h2>总结：让跨境卖家第一次拥有“会成长的多国家运营团队”</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>今天已经做到</h3>
+            <ul>
+              <li>多智能体协作分析一个商品</li>
+              <li>输出市场优先级、本地化建议和风险边界</li>
+              <li>把经验沉淀为国家长期记忆</li>
+              <li>通过工作台把依据解释清楚</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>下一步会继续做</h3>
+            <ul>
+              <li>接入更多实时趋势和评论数据源</li>
+              <li>扩展更多国家和更多类目</li>
+              <li>把记忆系统产品化为可编辑知识面板</li>
+              <li>把验证体系升级为更系统的自动评测平台</li>
+            </ul>
+          </article>
+        </div>
+        <p style="margin-top: 28px;" class="big-statement">WorldSeller 的核心价值是：<span class="accent">让一次商品分析，逐步进化成可积累、可复用、可验证的全球运营知识资产。</span></p>
+        <div class="footer-note">10</div>
+      </section>
+    </main>
+  </body>
+</html>

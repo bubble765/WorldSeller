@@ -1,0 +1,128 @@
+{
+  "market": "germany",
+  "product_category": "softshell_outdoor_jacket",
+  "data_source": "offline_sample",
+  "data_source_note": "Basierend auf Amazon.de und Outdoor-Haendler Bewertungsmustern fuer Softshelljacken, Regenjacken und alltagstaugliche Funktionsjacken in Deutschland",
+  "reviews": [
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "Pendeln bei Wind und leichtem Regen",
+      "praise_points": ["haelt Wind gut ab", "angenehm atmungsaktiv", "passt zu Alltag und Outdoor"],
+      "complaint_points": [],
+      "decision_factor": "klare Angaben zu Material und Pflege",
+      "language_style": "sachlich_praktisch",
+      "quote": "Ich trage die Jacke auf dem Fahrrad zur Arbeit und am Wochenende beim Spazierengehen. Sie blockt den Wind gut und wirkt nicht wie reine Sportausruestung."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "Wandern in wechselhaftem Wetter",
+      "praise_points": ["leichte Softshell", "gut verstaubar", "Reissverschluesse laufen sauber"],
+      "complaint_points": ["Kapuze koennte tiefer sitzen"],
+      "decision_factor": "Packmass und Gewicht genannt",
+      "language_style": "outdoor_praktisch",
+      "quote": "Fuer Tageswanderungen im Harz ideal. Nicht zu schwer, schnell uebergezogen und klein genug fuer den Rucksack."
+    },
+    {
+      "rating": 2,
+      "sentiment": "negative",
+      "purchase_motivation": "Regenjacke fuer taeglichen Gebrauch",
+      "praise_points": ["schlichtes Design"],
+      "complaint_points": ["Materialangaben unvollstaendig", "keine Angaben zur Wasserdichtigkeit", "Pflegehinweise fehlen"],
+      "decision_factor": "Preis — bereut",
+      "language_style": "kritisch_detailorientiert",
+      "quote": "Auf der Produktseite steht wind- und wasserfest, aber es fehlen konkrete Angaben und sogar die Materialzusammensetzung ist unvollstaendig. So etwas geht fuer mich in Deutschland gar nicht."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "Reise mit wenig Gepaeck",
+      "praise_points": ["leicht", "unkompliziert zu waschen", "sieht nicht zu technisch aus"],
+      "complaint_points": [],
+      "decision_factor": "alltagstaugliche Produktbilder",
+      "language_style": "reise_alltag",
+      "quote": "Ich wollte eine Jacke, die im Zug, in der Stadt und auf kurzen Wanderungen funktioniert. Genau diese Mischung aus funktional und alltagstauglich habe ich gesucht."
+    },
+    {
+      "rating": 3,
+      "sentiment": "mixed",
+      "purchase_motivation": "Hundespaziergaenge bei unbestaendigem Wetter",
+      "praise_points": ["guter Schutz gegen Wind", "Taschen nuetzlich"],
+      "complaint_points": ["faellt etwas kleiner aus", "Aermel koennten laenger sein"],
+      "decision_factor": "Kundenfotos mit Passform",
+      "language_style": "praktisch_neutral",
+      "quote": "Funktional ist die Jacke gut, aber die Groessenangaben sind knapp. Wer noch einen Midlayer darunter tragen will, sollte das beruecksichtigen."
+    },
+    {
+      "rating": 1,
+      "sentiment": "negative",
+      "purchase_motivation": "Schutz bei Wind und Nieselregen",
+      "praise_points": [],
+      "complaint_points": ["naht nach wenigen Wochen aufgegangen", "Reissverschluss hakelt", "wirkt nicht langlebig"],
+      "decision_factor": "guenstiger Preis — Fehlkauf",
+      "language_style": "enttaeuscht_qualitaet",
+      "quote": "Nach drei Wochen alltaeglicher Nutzung loeste sich die Naht an der Schulter und der Frontreissverschluss klemmte. Fuer eine Funktionsjacke erwarte ich deutlich mehr Haltbarkeit."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "Gartenarbeit und Freizeit",
+      "praise_points": ["robustes Material", "schmutzunempfindlich", "laesst Bewegungsfreiheit"],
+      "complaint_points": ["Innenetikett kratzt etwas"],
+      "decision_factor": "Beschreibung der Stoffstaerke",
+      "language_style": "garten_praktisch",
+      "quote": "Beim Arbeiten im Garten stoert nichts, die Jacke macht jede Bewegung mit und wirkt deutlich robuster als viele modische Modelle."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "taeglicher Einsatz zwischen Buero und Freizeit",
+      "praise_points": ["schwarze Farbe wirkt sauber", "minimalistischer Look", "angenehm zu tragen"],
+      "complaint_points": [],
+      "decision_factor": "schlichte Produktoptik ohne uebertriebene Logos",
+      "language_style": "urban_sachlich",
+      "quote": "Genau die Art Jacke, die in Deutschland gut funktioniert: unaufgeregt, funktional und ordentlich verarbeitet. Sie passt sowohl ins Buero als auch zum Wochenendausflug."
+    },
+    {
+      "rating": 2,
+      "sentiment": "negative",
+      "purchase_motivation": "Mehrtagestour mit wechselhaftem Wetter",
+      "praise_points": ["leicht zu tragen"],
+      "complaint_points": ["nicht atmungsaktiv genug bergauf", "Ruecken wird schnell feucht", "Belueftung fehlt"],
+      "decision_factor": "zu allgemeine Funktionsversprechen",
+      "language_style": "outdoor_kritisch",
+      "quote": "Fuer lockere Spaziergaenge okay, aber bei Anstieg oder schnellerem Tempo staut sich die Waerme. Wer echte Aktivnutzung plant, braucht glaubwuerdigere Angaben zur Atmungsaktivitaet."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "Kauf fuer meinen Mann zum Wandern",
+      "praise_points": ["gute Passform ueber Fleece", "Taschen sinnvoll platziert", "wirkt wetterfest"],
+      "complaint_points": ["Farbe minimal dunkler als auf den Fotos"],
+      "decision_factor": "ehrliche Groessentabelle",
+      "language_style": "familie_praktisch",
+      "quote": "Mein Mann traegt die Jacke beim Wandern und auf Reisen. Besonders hilfreich war, dass die Groessentabelle realistisch war und genug Platz fuer eine zweite Lage liess."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "Kauf fuer mich fuer Alltag und Ausfluege",
+      "praise_points": ["bequeme Schultern", "alltagstaugliche Laenge", "kein uebertrieben sportlicher Schnitt"],
+      "complaint_points": ["waere mit genauer Stoffangabe noch vertrauenswuerdiger"],
+      "decision_factor": "neutrale Stylingfotos statt reine Bergsportbilder",
+      "language_style": "alltag_neutral",
+      "quote": "Ich wollte keine klar feminine Modejacke, sondern eine schlichte Funktionsjacke fuer Alltag und Ausfluege. Genau diese neutrale Richtung hat mich ueberzeugt."
+    },
+    {
+      "rating": 3,
+      "sentiment": "mixed",
+      "purchase_motivation": "Ersatz fuer eine alte Softshelljacke",
+      "praise_points": ["ordentliche Winddichte", "saubere Verarbeitung am Kragen"],
+      "complaint_points": ["Pilling nach mehreren Waeschen", "Farbe verliert etwas Tiefe"],
+      "decision_factor": "Pflegeeigenschaften in den Rezensionen",
+      "language_style": "qualitaetsvergleich",
+      "quote": "Im direkten Vergleich mit meiner alten Softshell ist sie leichter und moderner, aber nach einigen Waeschen sieht man erste Spuren. Die Pflege- und Haltbarkeitsangaben sollten klarer sein."
+    }
+  ]
+}

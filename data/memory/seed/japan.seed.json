@@ -1,0 +1,63 @@
+{
+  "market": "Japan",
+  "seed_version": "1.0",
+  "description": "初期种子记忆，模拟日本专家已分析若干防护服饰商品后积累的洞察",
+  "seed_insights": [
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "防护类服装在日本强调JIS/UPF等认证数据比功效描述有效。消费者更信任第三方标准而非卖家自述，具体数值（如UV遮蔽率97.3%）比模糊表述转化率高30%以上。",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "日本女装消费者对「收纳便携」的重视度高于欧美市场，可折叠/可压缩是强差异化卖点。「折りたたんでポーチに入る」（可折叠放入小包）在评论中反复出现为正面评价。",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "「冷房対策」（空调防护）是日本独有的购买动机，在其他四国均无对应需求。夏季室内外温差大，UV开衫兼顾户外防晒和室内御寒的双重功能是核心卖点，需在文案中明确提及。",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "risk_pattern",
+      "content": "日本平台对「最強」「第一」「日本一」等最高级表述严格限制，需避免在Listing中使用。Amazon Japan和楽天均有明确规定，违规会导致商品下架。",
+      "confidence": "high",
+      "evidence_source": "seed_platform_rules"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "risk_pattern",
+      "content": "机器翻译的日语文案会被Amazon Japan降权，且日本消费者对不自然的日语极为敏感，会在评论中直接指出并给差评。必须使用母语级别的日语文案。",
+      "confidence": "high",
+      "evidence_source": "seed_platform_rules"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "positioning",
+      "content": "「着る日焼け止め」（可穿戴防晒霜）是日本市场最有记忆点的品牌概念词，将UV服饰与消费者熟悉的防晒霜概念关联，显著提升点击率。结合「美白対策」定位效果更强。",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "insight",
+      "content": "日本消费者对洗涤后UV功能退化极为敏感，LDK杂志测试曝光此问题后，「洗濯後もUV効果持続」成为高转化卖点。需明确标注可维持UV功能的洗涤次数。",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    },
+    {
+      "category": "apparel",
+      "memory_type": "risk_pattern",
+      "content": "日本市场尺码与中国/欧美标准差异显著，「サイズが小さすぎる」是跨境卖家最常见差评。必须提供日本规格（S/M/L/LL）加厘米实测尺寸对照表。",
+      "confidence": "high",
+      "evidence_source": "seed_market_research"
+    }
+  ]
+}

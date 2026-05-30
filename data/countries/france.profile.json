@@ -1,0 +1,114 @@
+{
+  "market": "France",
+  "market_name_local": "France",
+  "platform_primary": "Amazon.fr",
+  "platform_secondary": "Zalando France",
+  "currency": "EUR",
+  "language": "fr",
+  "consumer_preferences": [
+    "Style and silhouette come before technical framing in women's apparel",
+    "Lightweight comfort and elegant drape are strong decision drivers",
+    "French shoppers respond to refined styling more than overt performance positioning",
+    "A versatile piece that works from city daytime to evening wear has stronger appeal",
+    "Fabric feel, polish, and flattering cut matter more than stacked claims",
+    "Visible trust signals such as composition clarity and care details improve confidence"
+  ],
+  "aesthetic_style": [
+    "Classic French palette: black, white, beige, navy, and muted neutrals",
+    "Chic but practical styling",
+    "Lightweight knit or woven texture with a refined appearance",
+    "Open-front or button-down silhouettes over sporty constructions",
+    "Fitted and flattering cuts rather than oversized shapes",
+    "Lifestyle imagery such as street, café, terrace, and urban everyday scenes"
+  ],
+  "content_style": [
+    "Lead with style, silhouette, and ease of wear",
+    "Use narrative-forward copy that describes realistic lifestyle scenarios",
+    "Keep the tone elegant and fashion-aware rather than technical",
+    "Highlight léger, respirant, facile à porter, and versatile styling cues",
+    "Explain fabric feel, care, and fit in a polished way",
+    "Avoid over-clinical or over-engineered positioning for ordinary apparel"
+  ],
+  "commerce_concerns": [
+    "Prime eligibility and delivery speed still influence conversion on Amazon.fr",
+    "EU textile composition requirements must be respected in French",
+    "Review volume and review quality are important trust signals",
+    "Return policy and fit clarity matter because shoppers are cautious on sizing",
+    "A polished product page is expected even for mid-price apparel",
+    "Fashion consumers are sensitive to awkward translation and clumsy tone"
+  ],
+  "platform_notes": [
+    "Amazon.fr: French fiber composition and sizing clarity are essential for apparel",
+    "Zalando France: stronger tolerance for style-led presentation and higher visual quality",
+    "La Redoute and Cdiscount users are more value-sensitive",
+    "Fashion-first presentation generally performs better than technical framing",
+    "Titles and bullets should balance elegance with practical detail"
+  ],
+  "holiday_and_seasonality": [
+    "March-April: spring wardrobe refresh supports lightweight layering",
+    "May-July: strong demand for breathable, easy summer layering pieces",
+    "August-September: holiday and warm-weather wear remains relevant in southern regions",
+    "Seasonal transitions support versatile city-to-travel wardrobe messaging"
+  ],
+  "local_keywords": [
+    "cardigan femme",
+    "gilet femme léger",
+    "cardigan femme respirant",
+    "gilet femme été",
+    "cardigan femme chic",
+    "cardigan femme bureau",
+    "gilet femme élégant",
+    "cardigan léger femme été",
+    "veste légère femme",
+    "maille légère femme"
+  ],
+  "risk_rules": [
+    {
+      "risk_type": "platform_compliance",
+      "description": "Le libellé de composition textile en français est indispensable sur la fiche produit.",
+      "severity": "high",
+      "action": "Afficher clairement la composition complète des fibres en français."
+    },
+    {
+      "risk_type": "sizing",
+      "description": "Un guidage de taille imprécis entraîne des retours et des avis négatifs.",
+      "severity": "high",
+      "action": "Ajouter un guide de taille UE en cm et une note sur la coupe."
+    },
+    {
+      "risk_type": "image",
+      "description": "Une esthétique trop sportive ou trop technique peut réduire l'attractivité sur un vêtement du quotidien.",
+      "severity": "medium",
+      "action": "Privilégier des visuels urbains élégants et naturels."
+    },
+    {
+      "risk_type": "functional_claim",
+      "description": "Des promesses fonctionnelles trop larges ou insuffisamment prouvées nuisent à la confiance.",
+      "severity": "medium",
+      "action": "S'en tenir aux bénéfices visibles et aux faits confirmés."
+    },
+    {
+      "risk_type": "cultural",
+      "description": "Un ton trop clinique ou trop alarmiste convient mal à une catégorie mode du quotidien.",
+      "severity": "medium",
+      "action": "Conserver un discours plus aspirational, élégant et pratique."
+    }
+  ],
+  "evidence_sources": [
+    "Amazon.fr cardigan femme observations",
+    "Zalando France lightweight layering observations",
+    "French apparel listing best-practice notes",
+    "EU textile presentation requirements summary"
+  ],
+  "price_range_eur": {
+    "budget": "14-20",
+    "sweet_spot": "20-35",
+    "premium": "40-80",
+    "specialist": "80-120"
+  },
+  "competitor_benchmark": {
+    "quality_standard": "Mid-range French and European women's cardigan and light jacket brands",
+    "price_leader": "Mass-market cardigan listings on Amazon.fr in the €14-24 range",
+    "differentiation_gap": "A chic, breathable, easy-to-style cardigan in the €25-35 band with better fit clarity and presentation"
+  }
+}

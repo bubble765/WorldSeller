@@ -1,0 +1,19 @@
+{
+  "title": "Ultra-Lightweight Folding Parasol with UV Cut and Heat Shield",
+  "description": "A compact folding parasol inspired by Wpc. lightweight mini parasols. The source product highlights about 125 g weight, 100% light-blocking fabric, 99.9% UV-cut fabric performance, UPF 50+, heat shielding, and dual sun/rain use in a slim carry shape.",
+  "materials": ["100% Polyester canopy", "Lightweight folding frame"],
+  "certifications": ["UPF 50+"],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Slim foldable parasol in neutral colors, mini umbrella silhouette, compact bag carry, summer city commute and travel use",
+  "price_usd": 24.9,
+  "cluster": "uv_commute_apparel_accessories",
+  "source_urls": [
+    "https://www.wpc-store.com/c/women/women-parasol/women-parasol-mini/801-17935-102"
+  ],
+  "validation_notes": {
+    "why_in_set": "Japan 对日傘语境很强，Germany 则更可能回到数值、材质、携带性表达，可验证国家差异是否明显",
+    "expected_overlap": ["UV and heat shielding claims", "commute portability"],
+    "expected_difference": ["Japan 应更自然地进入 parasol / 晴雨兼用场景，Germany 应更强调 measurable protection and product specs"]
+  }
+}

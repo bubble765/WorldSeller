@@ -1,0 +1,19 @@
+{
+  "title": "Cold-Retention Travel Mug 0.5L with Straw and 3 Lid Positions",
+  "description": "A 0.5 L cold-retention travel mug based on EMSA Travel Mug Cool3. The source product highlights three lid positions, straw drinking or direct sipping, cup-holder compatibility, a robust stainless body, and cold retention up to 12 hours or 24 hours with ice cubes.",
+  "materials": ["Stainless Steel", "Polypropylene"],
+  "certifications": ["5-year manufacturer warranty"],
+  "platform": "Amazon",
+  "target_markets": ["Japan", "Germany"],
+  "image_description": "Large insulated cold drink tumbler with straw option, stainless body, car holder fit, summer commute and outdoor hydration scene",
+  "price_usd": 32.99,
+  "cluster": "lunch_to_go_containers",
+  "source_urls": [
+    "https://www.emsa.com/produkt/travel-mug-cool3"
+  ],
+  "validation_notes": {
+    "why_in_set": "与 compact mug 同簇但偏冷饮和 straw 使用，可验证 memory 是否能区分 hot coffee mug 与 cold hydration tumbler",
+    "expected_overlap": ["portable insulated drinkware", "car holder use", "commute carry"],
+    "expected_difference": ["应新增 straw use、cold retention、three lid positions，而不是复用普通 coffee mug 表述"]
+  }
+}

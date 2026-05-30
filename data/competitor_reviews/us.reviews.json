@@ -1,0 +1,158 @@
+{
+  "market": "us",
+  "product_category": "sun_protection_cardigan",
+  "data_source": "offline_sample",
+  "data_source_note": "Based on Amazon.com review patterns, Wirecutter editorial findings, TikTok Shop review data 2025-2026",
+  "reviews": [
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "skin cancer prevention — family history",
+      "praise_points": ["actually blocks the sun", "lightweight enough to forget wearing it", "UPF 50+ certified"],
+      "complaint_points": [],
+      "decision_factor": "Skin Cancer Foundation seal on listing",
+      "language_style": "health_conscious",
+      "quote": "My dermatologist recommended UPF clothing after my mom's melanoma diagnosis. This is the first one that doesn't make me look like I'm wearing a hazmat suit."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "beach vacation cover-up",
+      "praise_points": ["great beach cover up", "packs flat", "looks stylish not sporty"],
+      "complaint_points": [],
+      "decision_factor": "lifestyle photos showing beach use",
+      "language_style": "casual_lifestyle",
+      "quote": "Finally a sun shirt that doesn't look frumpy. Wore it all week in Cancun and got zero burns."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "hiking and outdoor activities",
+      "praise_points": ["pockets are great", "quick dry", "good coverage"],
+      "complaint_points": ["runs slightly small — size up"],
+      "decision_factor": "pockets mentioned in title",
+      "language_style": "outdoor_practical",
+      "quote": "Perfect for hiking. The pockets actually fit my phone. Size up though — I'm usually a M and the M was snug."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "anti-aging skincare investment",
+      "praise_points": ["lightweight", "breathable", "looks like regular fashion"],
+      "complaint_points": [],
+      "decision_factor": "anti-aging framing in product description",
+      "language_style": "skincare_millennial",
+      "quote": "I spend so much on serums and retinol — I'm not going to undo it with sun damage. This is now part of my daily routine."
+    },
+    {
+      "rating": 2,
+      "sentiment": "negative",
+      "purchase_motivation": "outdoor gardening",
+      "praise_points": ["good length"],
+      "complaint_points": ["too hot in summer heat", "not breathable as advertised", "felt like wearing a plastic bag"],
+      "decision_factor": "misleading 'cooling' claim",
+      "language_style": "frustrated_practical",
+      "quote": "Wore this gardening in 85°F and was drenched in sweat within 20 minutes. The 'cooling fabric' claim is a lie."
+    },
+    {
+      "rating": 3,
+      "sentiment": "mixed",
+      "purchase_motivation": "everyday sun protection",
+      "praise_points": ["good UV protection", "nice color"],
+      "complaint_points": ["sizing runs small", "sleeves too short for full wrist coverage"],
+      "decision_factor": "price point",
+      "language_style": "practical_consumer",
+      "quote": "The UV protection seems legit but I had to size up two sizes and the sleeves still don't reach my wrists."
+    },
+    {
+      "rating": 1,
+      "sentiment": "negative",
+      "purchase_motivation": "UPF protection for sensitive skin",
+      "praise_points": [],
+      "complaint_points": ["UPF claim unverified", "no certification documentation", "fabric feels cheap and thin"],
+      "decision_factor": "price — regrets not paying more",
+      "language_style": "skeptical_informed",
+      "quote": "There's no way this is actually UPF 50+. It's basically a see-through mesh. No test report, no certification. Avoid."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "travel to tropical destination",
+      "praise_points": ["packs into its own pocket", "lightweight", "versatile for city and beach"],
+      "complaint_points": ["color slightly different from photos"],
+      "decision_factor": "packable feature mentioned in listing",
+      "language_style": "travel_focused",
+      "quote": "Took this to Thailand — perfect. Packs tiny, works for temples and beach. Color was more beige than white but still nice."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "outdoor concerts and events",
+      "praise_points": ["stylish enough for events", "real sun protection", "comfortable all day"],
+      "complaint_points": [],
+      "decision_factor": "dermatologist recommendation on TikTok",
+      "language_style": "social_media_influenced",
+      "quote": "Saw a derm on TikTok recommend this exact brand. Wore it to a 6-hour outdoor festival — zero burn, looked cute."
+    },
+    {
+      "rating": 2,
+      "sentiment": "negative",
+      "purchase_motivation": "running and exercise",
+      "praise_points": ["good length"],
+      "complaint_points": ["too warm for running", "hood slips back constantly", "not athletic enough"],
+      "decision_factor": "misleading athletic positioning",
+      "language_style": "athletic_user",
+      "quote": "Way too hot for actual exercise. The hood doesn't stay up. Fine for walking but not for running in summer."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "everyday commute and errands",
+      "praise_points": ["looks like regular cardigan", "good sun protection", "machine washable"],
+      "complaint_points": ["slight pilling after 10 washes"],
+      "decision_factor": "machine washable claim",
+      "language_style": "practical_everyday",
+      "quote": "Looks totally normal — nobody knows it's a sun shirt. Washes well. Some pilling starting after a few months but still works."
+    },
+    {
+      "rating": 5,
+      "sentiment": "positive",
+      "purchase_motivation": "post-surgery sun sensitivity",
+      "praise_points": ["full coverage", "gentle on sensitive skin", "OEKO-TEX certified"],
+      "complaint_points": [],
+      "decision_factor": "OEKO-TEX certification",
+      "language_style": "health_medical",
+      "quote": "After my surgery I needed full sun coverage with no harsh chemicals. OEKO-TEX certified and covers everything. Perfect."
+    },
+    {
+      "rating": 3,
+      "sentiment": "mixed",
+      "purchase_motivation": "beach cover-up",
+      "praise_points": ["good coverage", "nice fabric"],
+      "complaint_points": ["runs long for petite women", "boxy silhouette"],
+      "decision_factor": "beach lifestyle photos",
+      "language_style": "petite_consumer",
+      "quote": "I'm 5'2\" and this hits mid-thigh on me — way too long. The proportions are designed for taller women."
+    },
+    {
+      "rating": 4,
+      "sentiment": "positive",
+      "purchase_motivation": "mother buying for outdoor activities with kids",
+      "praise_points": ["durable", "easy care", "good protection"],
+      "complaint_points": ["wish it came in more colors"],
+      "decision_factor": "family outdoor use case in listing",
+      "language_style": "mom_practical",
+      "quote": "Bought this for our family beach trips. Washes great, holds up well. My kids ask why I'm always covered up but I'd rather be safe."
+    },
+    {
+      "rating": 1,
+      "sentiment": "negative",
+      "purchase_motivation": "UV protection for fair skin",
+      "praise_points": [],
+      "complaint_points": ["color faded after 3 washes", "UV coating washed off", "cheap quality"],
+      "decision_factor": "low price — regrets",
+      "language_style": "quality_disappointed",
+      "quote": "The white turned grey after 3 washes and I'm pretty sure the UV protection is gone too. You get what you pay for."
+    }
+  ]
+}

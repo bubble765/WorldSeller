@@ -1,0 +1,117 @@
+{
+  "market": "US",
+  "market_name_local": "United States",
+  "platform_primary": "Amazon.com",
+  "platform_secondary": "TikTok Shop US",
+  "currency": "USD",
+  "language": "en",
+  "consumer_preferences": [
+    "Lightweight comfort and breathable wearability are core decision factors for women's apparel",
+    "Accurate size charts and fit expectations strongly affect conversion and return rate",
+    "Versatile styling across commute, casual outings, and travel improves appeal",
+    "Pockets, drape, and easy layering are practical value drivers for outerwear-like apparel",
+    "Consumers prefer clothing that feels polished without looking overly technical",
+    "Material feel and care convenience matter more than exaggerated performance claims"
+  ],
+  "aesthetic_style": [
+    "Casual lifestyle with a clean, wearable silhouette",
+    "Neutral colors such as white, navy, sage, blush, black, and beige",
+    "Flattering but not tight fit, suitable for layering",
+    "Open-front and soft-structure styles work well for everyday coordination",
+    "Lifestyle imagery should feel natural, relaxed, and contemporary",
+    "Outfit scenes can include café, commute, travel, and weekend settings"
+  ],
+  "content_style": [
+    "Lead with silhouette, comfort, and outfit versatility before technical details",
+    "Use clear, everyday language instead of specialist apparel jargon",
+    "Describe realistic use cases such as office layering, travel, and light outdoor wear",
+    "Highlight fabric feel, breathability, and fit clarity with concrete wording",
+    "Avoid medical, exaggerated, or unverified functional framing",
+    "For TikTok Shop, keep messaging visual, simple, and outfit-oriented"
+  ],
+  "commerce_concerns": [
+    "Prime eligibility strongly affects conversion on Amazon.com",
+    "Size chart clarity and fit notes are essential because apparel returns are high",
+    "Variant setup by size and color should be clean and easy to compare",
+    "Review count and review quality strongly influence trust",
+    "Care instructions and material transparency reduce hesitation",
+    "TikTok Shop requires faster visual payoff and simpler hook language than Amazon"
+  ],
+  "platform_notes": [
+    "Amazon.com: pure white background main image is mandatory",
+    "Amazon.com: parent-child ASIN setup is important for apparel size and color variants",
+    "Amazon.com: fit, fabric, and care details should appear early in bullets and A+ content",
+    "TikTok Shop: focus on try-on effect, drape, movement, and outfit pairing",
+    "Both platforms: consistency between title, bullets, and imagery is critical",
+    "Both platforms: avoid absolute performance claims without strong evidence"
+  ],
+  "holiday_and_seasonality": [
+    "March-May: spring layering demand rises",
+    "May-August: lightweight apparel and travel-friendly layering peak",
+    "Back-to-school season supports office-casual and dailywear messaging",
+    "Holiday travel periods increase demand for versatile, pack-friendly clothing",
+    "Warmer southern states create a longer season for lightweight outer layers",
+    "Late summer and early fall still support breathable layering narratives"
+  ],
+  "local_keywords": [
+    "women's cardigan",
+    "lightweight cardigan women",
+    "breathable cardigan women",
+    "open front cardigan women",
+    "women's casual layering cardigan",
+    "travel cardigan women",
+    "women's office casual cardigan",
+    "soft lightweight jacket women",
+    "women's summer layering top",
+    "women's knit outer layer"
+  ],
+  "risk_rules": [
+    {
+      "risk_type": "sizing",
+      "description": "Sizing mismatch is one of the top reasons for returns in US apparel.",
+      "severity": "high",
+      "action": "Provide a clear US size chart in inches and a fit note such as relaxed fit or size up if between sizes."
+    },
+    {
+      "risk_type": "platform_compliance",
+      "description": "Titles and bullets that overstate unverified functionality may trigger suppression or poor buyer trust.",
+      "severity": "high",
+      "action": "Keep function wording evidence-based and aligned with visible product facts."
+    },
+    {
+      "risk_type": "image",
+      "description": "Overly clinical or inconsistent product imagery lowers click-through for fashion-oriented apparel.",
+      "severity": "medium",
+      "action": "Use clean white-background main images and natural lifestyle secondary images."
+    },
+    {
+      "risk_type": "functional_claim",
+      "description": "Broad technical claims without evidence can create negative reviews and trust issues.",
+      "severity": "medium",
+      "action": "Only describe material feel, construction, and benefits that are directly supported."
+    },
+    {
+      "risk_type": "platform_compliance",
+      "description": "Confusing variant structure across size and color can hurt conversion and ad efficiency.",
+      "severity": "medium",
+      "action": "Keep color naming, size progression, and parent-child setup consistent across listings."
+    }
+  ],
+  "evidence_sources": [
+    "Amazon.com women's cardigan bestseller observations (May 2026)",
+    "TikTok Shop US apparel category observations (May 2026)",
+    "US apparel fit and return behavior summaries",
+    "General Amazon apparel listing best-practice references"
+  ],
+  "price_range_usd": {
+    "budget": "15-25",
+    "sweet_spot": "25-45",
+    "premium": "45-75",
+    "specialist": "75-120"
+  },
+  "competitor_benchmark": {
+    "quality_standard": "Mid-range fashion cardigan and lightweight jacket brands in the $35-60 band",
+    "price_leader": "Mass-market Amazon cardigan listings in the $18-35 band",
+    "differentiation_gap": "A polished, breathable, easy-layering cardigan with clear size guidance and stronger styling presentation at $28-42"
+  }
+}
